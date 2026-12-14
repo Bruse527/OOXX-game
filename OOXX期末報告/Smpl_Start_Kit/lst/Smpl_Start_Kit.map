@@ -1,0 +1,284 @@
+ARM Linker, 4.1 [Build 894] [Evaluation]
+
+==============================================================================
+
+Small function inlining results
+
+Inlined function __aeabi_idiv0 from aeabi_idiv0.o at offset 0x154 in aeabi_sdiv.o(.text).
+Inlined Instruction: BX       lr
+Inlined function __aeabi_idiv0 from aeabi_idiv0.o at offset 0x154 in aeabi_sdiv_div0.o(.text).
+Inlined Instruction: BX       lr
+Inlined function _platform_pre_stackheap_init from boardinit1.o at offset 0x0 in rtentry2.o(.ARM.Collect$$rtentry$$00000001).
+Inlined Instruction: BX       lr
+Inlined function __ARM_get_argv from no_argv.o at offset 0x2 in argv_veneer.o(.text).
+Inlined Instruction: BX       lr
+Inlined function _fp_init from fpinit.o at offset 0x2 in libinit.o(.ARM.Collect$$libinit$$00000000).
+Inlined Instruction: BX       lr
+Inlined function _platform_pre_lib_shutdown from boardshut.o at offset 0x0 in rtexit2.o(.ARM.Collect$$rtexit$$00000001).
+Inlined Instruction: BX       lr
+Inlined total of 6 calls.
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x000001bd
+
+  Load Region LR_1 (Base: 0x00000000, Size: 0x00002004, Max: 0xffffffff, ABSOLUTE)
+
+    Execution Region ER_RO (Base: 0x00000000, Size: 0x000019a0, Max: 0xffffffff, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x00000000   0x000000c0   Data   RO           55    RESET               startup_nuc1xx.o
+    0x000000c0   0x00000008   Code   RO         1405  * !!!main             c_p.l(__main.o)
+    0x000000c8   0x0000003c   Code   RO         1576    !!!scatter          c_p.l(__scatter.o)
+    0x00000104   0x0000001a   Code   RO         1578    !!handler_copy      c_p.l(__scatter_copy.o)
+    0x0000011e   0x00000002   PAD
+    0x00000120   0x0000001c   Code   RO         1580    !!handler_zi        c_p.l(__scatter_zi.o)
+    0x0000013c   0x00000002   Code   RO         1393    .ARM.Collect$$_printf_percent$$00000000  c_p.l(_printf_percent.o)
+    0x0000013e   0x0000000a   Code   RO         1391    .ARM.Collect$$_printf_percent$$00000013  c_p.l(_printf_c.o)
+    0x00000148   0x0000000a   Code   RO         1392    .ARM.Collect$$_printf_percent$$00000014  c_p.l(_printf_s.o)
+    0x00000152   0x00000004   Code   RO         1418    .ARM.Collect$$_printf_percent$$00000017  c_p.l(_printf_percent_end.o)
+    0x00000156   0x00000006   Code   RO         1499    .ARM.Collect$$libinit$$00000000  c_p.l(libinit.o)
+    0x0000015c   0x00000000   Code   RO         1421    .ARM.Collect$$libinit$$00000006  c_p.l(libinit2.o)
+    0x0000015c   0x00000000   Code   RO         1423    .ARM.Collect$$libinit$$00000008  c_p.l(libinit2.o)
+    0x0000015c   0x00000004   Code   RO         1424    .ARM.Collect$$libinit$$00000009  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1425    .ARM.Collect$$libinit$$0000000A  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1428    .ARM.Collect$$libinit$$0000000D  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1430    .ARM.Collect$$libinit$$0000000F  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1432    .ARM.Collect$$libinit$$00000011  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1434    .ARM.Collect$$libinit$$00000013  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1436    .ARM.Collect$$libinit$$00000015  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1438    .ARM.Collect$$libinit$$00000017  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1440    .ARM.Collect$$libinit$$00000019  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1442    .ARM.Collect$$libinit$$0000001B  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1444    .ARM.Collect$$libinit$$0000001D  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1446    .ARM.Collect$$libinit$$0000001F  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1448    .ARM.Collect$$libinit$$00000021  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1452    .ARM.Collect$$libinit$$00000028  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1454    .ARM.Collect$$libinit$$0000002A  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1456    .ARM.Collect$$libinit$$0000002C  c_p.l(libinit2.o)
+    0x00000160   0x00000000   Code   RO         1458    .ARM.Collect$$libinit$$0000002E  c_p.l(libinit2.o)
+    0x00000160   0x00000002   Code   RO         1459    .ARM.Collect$$libinit$$0000002F  c_p.l(libinit2.o)
+    0x00000162   0x00000002   Code   RO         1544    .ARM.Collect$$libshutdown$$00000000  c_p.l(libshutdown.o)
+    0x00000164   0x00000000   Code   RO         1561    .ARM.Collect$$libshutdown$$00000003  c_p.l(libshutdown2.o)
+    0x00000164   0x00000000   Code   RO         1564    .ARM.Collect$$libshutdown$$00000006  c_p.l(libshutdown2.o)
+    0x00000164   0x00000000   Code   RO         1567    .ARM.Collect$$libshutdown$$00000009  c_p.l(libshutdown2.o)
+    0x00000164   0x00000000   Code   RO         1569    .ARM.Collect$$libshutdown$$0000000B  c_p.l(libshutdown2.o)
+    0x00000164   0x00000000   Code   RO         1572    .ARM.Collect$$libshutdown$$0000000E  c_p.l(libshutdown2.o)
+    0x00000164   0x00000002   Code   RO         1573    .ARM.Collect$$libshutdown$$0000000F  c_p.l(libshutdown2.o)
+    0x00000166   0x00000000   Code   RO         1407    .ARM.Collect$$rtentry$$00000000  c_p.l(rtentry.o)
+    0x00000166   0x00000000   Code   RO         1461    .ARM.Collect$$rtentry$$00000002  c_p.l(rtentry2.o)
+    0x00000166   0x00000006   Code   RO         1473    .ARM.Collect$$rtentry$$00000004  c_p.l(rtentry4.o)
+    0x0000016c   0x00000000   Code   RO         1463    .ARM.Collect$$rtentry$$00000009  c_p.l(rtentry2.o)
+    0x0000016c   0x00000004   Code   RO         1464    .ARM.Collect$$rtentry$$0000000A  c_p.l(rtentry2.o)
+    0x00000170   0x00000000   Code   RO         1466    .ARM.Collect$$rtentry$$0000000C  c_p.l(rtentry2.o)
+    0x00000170   0x00000008   Code   RO         1467    .ARM.Collect$$rtentry$$0000000D  c_p.l(rtentry2.o)
+    0x00000178   0x00000002   Code   RO         1506    .ARM.Collect$$rtexit$$00000000  c_p.l(rtexit.o)
+    0x0000017a   0x00000000   Code   RO         1528    .ARM.Collect$$rtexit$$00000002  c_p.l(rtexit2.o)
+    0x0000017a   0x00000004   Code   RO         1529    .ARM.Collect$$rtexit$$00000003  c_p.l(rtexit2.o)
+    0x0000017e   0x00000006   Code   RO         1530    .ARM.Collect$$rtexit$$00000004  c_p.l(rtexit2.o)
+    0x00000184   0x00000038   Code   RO         1394    .emb_text           c_p.l(rand.o)
+    0x000001bc   0x00000064   Code   RO           56  * .text               startup_nuc1xx.o
+    0x00000220   0x00000028   Code   RO         1365    .text               c_p.l(noretval__2sprintf.o)
+    0x00000248   0x00000052   Code   RO         1369    .text               c_p.l(_printf_str.o)
+    0x0000029a   0x00000110   Code   RO         1379    .text               c_p.l(__printf_wp.o)
+    0x000003aa   0x00000002   PAD
+    0x000003ac   0x00000040   Code   RO         1395    .text               c_p.l(rand.o)
+    0x000003ec   0x0000015a   Code   RO         1399    .text               c_p.l(aeabi_sdiv.o)
+    0x00000546   0x00000006   Code   RO         1403    .text               c_p.l(heapauxi.o)
+    0x0000054c   0x00000030   Code   RO         1412    .text               c_p.l(_printf_char_common.o)
+    0x0000057c   0x0000000a   Code   RO         1414    .text               c_p.l(_sputc.o)
+    0x00000586   0x0000002e   Code   RO         1416    .text               c_p.l(_printf_char.o)
+    0x000005b4   0x0000003e   Code   RO         1481    .text               c_p.l(sys_stackheap_outer.o)
+    0x000005f2   0x0000000c   Code   RO         1484    .text               c_p.l(exit.o)
+    0x000005fe   0x00000002   PAD
+    0x00000600   0x00000008   Code   RO         1502    .text               c_p.l(libspace.o)
+    0x00000608   0x0000000c   Code   RO         1522    .text               c_p.l(sys_exit.o)
+    0x00000614   0x00000002   Code   RO         1524    .text               c_p.l(use_no_semi.o)
+    0x00000616   0x00000000   Code   RO         1526    .text               c_p.l(indicate_semi.o)
+    0x00000616   0x00000002   PAD
+    0x00000618   0x00000028   Code   RO          610    i.BOD_IRQHandler    drvsys.o
+    0x00000640   0x0000002c   Code   RO         1061    i.DrvGPIO_ClrBit    drvgpio.o
+    0x0000066c   0x00000028   Code   RO         1074    i.DrvGPIO_GetBit    drvgpio.o
+    0x00000694   0x00000078   Code   RO         1084    i.DrvGPIO_Open      drvgpio.o
+    0x0000070c   0x0000002c   Code   RO         1085    i.DrvGPIO_SetBit    drvgpio.o
+    0x00000738   0x0000002c   Code   RO          613    i.DrvSYS_Delay      drvsys.o
+    0x00000764   0x00000038   Code   RO          642    i.DrvSYS_SelectHCLKSource  drvsys.o
+    0x0000079c   0x00000088   Code   RO          647    i.DrvSYS_SetClockDivider  drvsys.o
+    0x00000824   0x00000080   Code   RO          650    i.DrvSYS_SetOscCtrl  drvsys.o
+    0x000008a4   0x00000024   Code   RO         1091    i.EINT0_IRQHandler  drvgpio.o
+    0x000008c8   0x00000024   Code   RO         1092    i.EINT1_IRQHandler  drvgpio.o
+    0x000008ec   0x0000003c   Code   RO         1093    i.GPAB_IRQHandler   drvgpio.o
+    0x00000928   0x00000040   Code   RO         1094    i.GPCDE_IRQHandler  drvgpio.o
+    0x00000968   0x00000218   Code   RO           61    i.Initial_pannel    lcd_driver.o
+    0x00000b80   0x0000001a   Code   RO          175    i.OpenKeyPad        tictactoe_main.o
+    0x00000b9a   0x00000002   PAD
+    0x00000b9c   0x00000028   Code   RO          658    i.PWRWU_IRQHandler  drvsys.o
+    0x00000bc4   0x00000064   Code   RO          341    i.SPI0_IRQHandler   drvspi.o
+    0x00000c28   0x00000064   Code   RO          342    i.SPI1_IRQHandler   drvspi.o
+    0x00000c8c   0x00000064   Code   RO          343    i.SPI2_IRQHandler   drvspi.o
+    0x00000cf0   0x00000064   Code   RO          344    i.SPI3_IRQHandler   drvspi.o
+    0x00000d54   0x0000007c   Code   RO          176    i.ScanKey           tictactoe_main.o
+    0x00000dd0   0x000000f4   Code   RO           62    i.SetPACA           lcd_driver.o
+    0x00000ec4   0x00000078   Code   RO           63    i.Show_Word         lcd_driver.o
+    0x00000f3c   0x000000a0   Code   RO           17    i.SystemCoreClockUpdate  system_nuc1xx.o
+    0x00000fdc   0x00000002   Code   RO           18    i.SystemInit        system_nuc1xx.o
+    0x00000fde   0x00000002   PAD
+    0x00000fe0   0x0000003c   Code   RO          938    i.UART02_IRQHandler  drvuart.o
+    0x0000101c   0x00000020   Code   RO          939    i.UART1_IRQHandler  drvuart.o
+    0x0000103c   0x00000058   Code   RO           65    i.WriteData         lcd_driver.o
+    0x00001094   0x0000000e   Code   RO         1381    i._is_digit         c_p.l(__printf_wp.o)
+    0x000010a2   0x00000002   PAD
+    0x000010a4   0x0000001c   Code   RO          177    i.board_full        tictactoe_main.o
+    0x000010c0   0x0000000c   Code   RO          178    i.buzzer_off        tictactoe_main.o
+    0x000010cc   0x00000028   Code   RO          179    i.cell_char         tictactoe_main.o
+    0x000010f4   0x00000050   Code   RO          180    i.check_winner      tictactoe_main.o
+    0x00001144   0x00000024   Code   RO          141    i.close_seven_segment  seven_segment.o
+    0x00001168   0x00000028   Code   RO           66    i.clr_all_pannal    lcd_driver.o
+    0x00001190   0x00000064   Code   RO          181    i.cpu_move          tictactoe_main.o
+    0x000011f4   0x00000074   Code   RO          182    i.draw_board        tictactoe_main.o
+    0x00001268   0x00000048   Code   RO          183    i.find_winning_move  tictactoe_main.o
+    0x000012b0   0x00000050   Code   RO          184    i.get_key           tictactoe_main.o
+    0x00001300   0x0000003e   Code   RO          185    i.lcd_line          tictactoe_main.o
+    0x0000133e   0x00000002   PAD
+    0x00001340   0x000000f0   Code   RO          186    i.main              tictactoe_main.o
+    0x00001430   0x000001cc   Code   RO          187    i.play_round        tictactoe_main.o
+    0x000015fc   0x0000006c   Code   RO          188    i.play_tone         tictactoe_main.o
+    0x00001668   0x00000028   Code   RO           67    i.print_lcd         lcd_driver.o
+    0x00001690   0x0000004c   Code   RO          189    i.random_empty      tictactoe_main.o
+    0x000016dc   0x00000030   Code   RO          190    i.seg_refresh_one   tictactoe_main.o
+    0x0000170c   0x0000001c   Code   RO          191    i.seg_wait_ms       tictactoe_main.o
+    0x00001728   0x0000004c   Code   RO          192    i.show_progress     tictactoe_main.o
+    0x00001774   0x00000040   Code   RO          193    i.show_run_bar      tictactoe_main.o
+    0x000017b4   0x00000040   Code   RO          142    i.show_seven_segment  seven_segment.o
+    0x000017f4   0x0000004c   Code   RO          194    i.update_score      tictactoe_main.o
+    0x00001840   0x000000a4   Code   RO          195    i.win_celebration   tictactoe_main.o
+    0x000018e4   0x00000090   Data   RO          197    .constdata          tictactoe_main.o
+    0x00001974   0x0000000c   Data   RO          198    .conststring        tictactoe_main.o
+    0x00001980   0x00000020   Data   RO         1574    Region$$Table       anon$$obj.o
+
+
+    Execution Region ER_RW (Base: 0x20000000, Size: 0x00000664, Max: 0xffffffff, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   0x0000001c   Data   RW           19    .data               system_nuc1xx.o
+    0x2000001c   0x00000010   Data   RW           68    .data               lcd_driver.o
+    0x2000002c   0x000005f0   Data   RW          134    .data               ascii_table.o
+    0x2000061c   0x0000000a   Data   RW          143    .data               seven_segment.o
+    0x20000626   0x00000002   PAD
+    0x20000628   0x00000018   Data   RW          199    .data               tictactoe_main.o
+    0x20000640   0x00000008   Data   RW          660    .data               drvsys.o
+    0x20000648   0x0000000c   Data   RW          940    .data               drvuart.o
+    0x20000654   0x00000010   Data   RW         1098    .data               drvgpio.o
+
+
+    Execution Region ER_ZI (Base: 0x20000664, Size: 0x000005a4, Max: 0xffffffff, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000664   0x00000009   Zero   RW          196    .bss                tictactoe_main.o
+    0x2000066d   0x00000003   PAD
+    0x20000670   0x00000050   Zero   RW          345    .bss                drvspi.o
+    0x200006c0   0x000000e4   Zero   RW         1396    .bss                c_p.l(rand.o)
+    0x200007a4   0x00000060   Zero   RW         1503    .bss                c_p.l(libspace.o)
+    0x20000804   0x00000004   PAD
+    0x20000808   0x00000000   Zero   RW           54    HEAP                startup_nuc1xx.o
+    0x20000808   0x00000400   Zero   RW           53    STACK               startup_nuc1xx.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+         0          0          0       1520          0        484   ascii_table.o
+         0          0          0          0          0       4188   core_cm0.o
+       444         70          0         16          0      10569   drvgpio.o
+       400         32          0          0         80       4776   drvspi.o
+       444         50          0          8          0       6426   drvsys.o
+        92         24          0         12          0       5051   drvuart.o
+      1068         26          0         16          0       4603   lcd_driver.o
+       100          4          0         10          0     119385   seven_segment.o
+       100         46        192          0       1024        744   startup_nuc1xx.o
+       162         30          0         28          0     119286   system_nuc1xx.o
+      2080        380        156         24          9      13039   tictactoe_main.o
+
+    ----------------------------------------------------------------------
+      4896        662        380       1636       1116     288551   Object Totals
+         0          0         32          0          0          0   (incl. Generated)
+         6          0          0          2          3          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+         8          0          0          0          0         68   __main.o
+       286          0          0          0          0        136   __printf_wp.o
+        60          8          0          0          0          0   __scatter.o
+        26          0          0          0          0          0   __scatter_copy.o
+        28          0          0          0          0          0   __scatter_zi.o
+        10          0          0          0          0          0   _printf_c.o
+        46          0          0          0          0        100   _printf_char.o
+        48          6          0          0          0         88   _printf_char_common.o
+         2          0          0          0          0          0   _printf_percent.o
+         4          0          0          0          0          0   _printf_percent_end.o
+        10          0          0          0          0          0   _printf_s.o
+        82          0          0          0          0         72   _printf_str.o
+        10          0          0          0          0         60   _sputc.o
+       346          0          0          0          0         92   aeabi_sdiv.o
+        12          0          0          0          0         64   exit.o
+         6          0          0          0          0        136   heapauxi.o
+         0          0          0          0          0          0   indicate_semi.o
+         6          0          0          0          0          0   libinit.o
+         6          0          0          0          0          0   libinit2.o
+         2          0          0          0          0          0   libshutdown.o
+         2          0          0          0          0          0   libshutdown2.o
+         8          4          0          0         96         68   libspace.o
+        40          4          0          0          0         84   noretval__2sprintf.o
+       120         18          0          0        228        156   rand.o
+         0          0          0          0          0          0   rtentry.o
+        12          0          0          0          0          0   rtentry2.o
+         6          0          0          0          0          0   rtentry4.o
+         2          0          0          0          0          0   rtexit.o
+        10          0          0          0          0          0   rtexit2.o
+        12          4          0          0          0         60   sys_exit.o
+        62          0          0          0          0         80   sys_stackheap_outer.o
+         2          0          0          0          0         68   use_no_semi.o
+
+    ----------------------------------------------------------------------
+      1284         44          0          0        328       1332   Library Totals
+        10          0          0          0          4          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+      1274         44          0          0        324       1332   c_p.l
+
+    ----------------------------------------------------------------------
+      1284         44          0          0        328       1332   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+      6180        706        380       1636       1444     287019   Grand Totals
+      6180        706        380       1636       1444     287019   ELF Image Totals
+      6180        706        380       1636          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                 6560 (   6.41kB)
+    Total RW  Size (RW Data + ZI Data)              3080 (   3.01kB)
+    Total ROM Size (Code + RO Data + RW Data)       8196 (   8.00kB)
+
+==============================================================================
+
