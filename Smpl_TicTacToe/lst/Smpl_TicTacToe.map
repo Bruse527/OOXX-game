@@ -1,0 +1,1658 @@
+ARM Linker, 4.1 [Build 894] [Evaluation]
+
+==============================================================================
+
+Small function inlining results
+
+Inlined function __aeabi_idiv0 from aeabi_idiv0.o at offset 0x154 in aeabi_sdiv.o(.text).
+Inlined Instruction: BX       lr
+Inlined function __aeabi_idiv0 from aeabi_idiv0.o at offset 0x154 in aeabi_sdiv_div0.o(.text).
+Inlined Instruction: BX       lr
+Inlined function _platform_pre_stackheap_init from boardinit1.o at offset 0x0 in rtentry2.o(.ARM.Collect$$rtentry$$00000001).
+Inlined Instruction: BX       lr
+Inlined function __ARM_get_argv from no_argv.o at offset 0x2 in argv_veneer.o(.text).
+Inlined Instruction: BX       lr
+Inlined function _fp_init from fpinit.o at offset 0x2 in libinit.o(.ARM.Collect$$libinit$$00000000).
+Inlined Instruction: BX       lr
+Inlined function _platform_pre_lib_shutdown from boardshut.o at offset 0x0 in rtexit2.o(.ARM.Collect$$rtexit$$00000001).
+Inlined Instruction: BX       lr
+Inlined total of 6 calls.
+
+==============================================================================
+
+Section Cross References
+
+    system_nuc1xx.o(i.SystemCoreClockUpdate) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    system_nuc1xx.o(i.SystemCoreClockUpdate) refers to system_nuc1xx.o(.data) for gau32ClkSrcTbl
+    startup_nuc1xx.o(STACK) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_nuc1xx.o(HEAP) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_nuc1xx.o(RESET) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_nuc1xx.o(RESET) refers to startup_nuc1xx.o(STACK) for __initial_sp
+    startup_nuc1xx.o(RESET) refers to startup_nuc1xx.o(.text) for Reset_Handler
+    startup_nuc1xx.o(RESET) refers to drvsys.o(i.BOD_IRQHandler) for BOD_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvtimer.o(i.WDT_IRQHandler) for WDT_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvgpio.o(i.EINT0_IRQHandler) for EINT0_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvgpio.o(i.EINT1_IRQHandler) for EINT1_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvgpio.o(i.GPAB_IRQHandler) for GPAB_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvgpio.o(i.GPCDE_IRQHandler) for GPCDE_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvtimer.o(i.TMR0_IRQHandler) for TMR0_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvtimer.o(i.TMR1_IRQHandler) for TMR1_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvtimer.o(i.TMR2_IRQHandler) for TMR2_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvtimer.o(i.TMR3_IRQHandler) for TMR3_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvspi.o(i.SPI0_IRQHandler) for SPI0_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvspi.o(i.SPI1_IRQHandler) for SPI1_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvspi.o(i.SPI2_IRQHandler) for SPI2_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvspi.o(i.SPI3_IRQHandler) for SPI3_IRQHandler
+    startup_nuc1xx.o(RESET) refers to drvsys.o(i.PWRWU_IRQHandler) for PWRWU_IRQHandler
+    startup_nuc1xx.o(.text) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_nuc1xx.o(.text) refers to system_nuc1xx.o(i.SystemInit) for SystemInit
+    startup_nuc1xx.o(.text) refers to __main.o(!!!main) for __main
+    startup_nuc1xx.o(.text) refers to startup_nuc1xx.o(HEAP) for Heap_Mem
+    startup_nuc1xx.o(.text) refers to startup_nuc1xx.o(STACK) for Stack_Mem
+    tictactoe_main.o(i.EINT1Callback) refers to tictactoe_main.o(.data) for menuRequest
+    tictactoe_main.o(i.Init_MenuButton) refers to drvgpio.o(i.DrvGPIO_Open) for DrvGPIO_Open
+    tictactoe_main.o(i.Init_MenuButton) refers to drvgpio.o(i.DrvGPIO_EnableEINT1) for DrvGPIO_EnableEINT1
+    tictactoe_main.o(i.Init_MenuButton) refers to tictactoe_main.o(i.EINT1Callback) for EINT1Callback
+    tictactoe_main.o(i.Init_Timer0) refers to drvtimer.o(i.DrvTIMER_Init) for DrvTIMER_Init
+    tictactoe_main.o(i.Init_Timer0) refers to drvtimer.o(i.DrvTIMER_Open) for DrvTIMER_Open
+    tictactoe_main.o(i.Init_Timer0) refers to drvtimer.o(i.DrvTIMER_SetTimerEvent) for DrvTIMER_SetTimerEvent
+    tictactoe_main.o(i.Init_Timer0) refers to drvtimer.o(i.DrvTIMER_EnableInt) for DrvTIMER_EnableInt
+    tictactoe_main.o(i.Init_Timer0) refers to drvtimer.o(i.DrvTIMER_Start) for DrvTIMER_Start
+    tictactoe_main.o(i.Init_Timer0) refers to tictactoe_main.o(i.Timer0_Tick) for Timer0_Tick
+    tictactoe_main.o(i.OpenKeyPad) refers to drvgpio.o(i.DrvGPIO_Open) for DrvGPIO_Open
+    tictactoe_main.o(i.ScanKey) refers to drvgpio.o(i.DrvGPIO_SetBit) for DrvGPIO_SetBit
+    tictactoe_main.o(i.ScanKey) refers to drvgpio.o(i.DrvGPIO_ClrBit) for DrvGPIO_ClrBit
+    tictactoe_main.o(i.ScanKey) refers to drvgpio.o(i.DrvGPIO_GetBit) for DrvGPIO_GetBit
+    tictactoe_main.o(i.Timer0_Tick) refers to seven_segment.o(i.close_seven_segment) for close_seven_segment
+    tictactoe_main.o(i.Timer0_Tick) refers to seven_segment.o(i.show_seven_segment) for show_seven_segment
+    tictactoe_main.o(i.Timer0_Tick) refers to tictactoe_main.o(.data) for segDigit
+    tictactoe_main.o(i.board_full) refers to tictactoe_main.o(.bss) for board
+    tictactoe_main.o(i.buzzer_init) refers to drvgpio.o(i.DrvGPIO_Open) for DrvGPIO_Open
+    tictactoe_main.o(i.buzzer_init) refers to drvgpio.o(i.DrvGPIO_SetBit) for DrvGPIO_SetBit
+    tictactoe_main.o(i.delay_us) refers to drvsys.o(i.DrvSYS_Delay) for DrvSYS_Delay
+    tictactoe_main.o(i.draw_big_o) refers to tictactoe_main.o(i.fb_set_pixel) for fb_set_pixel
+    tictactoe_main.o(i.draw_big_x) refers to tictactoe_main.o(i.fb_set_pixel) for fb_set_pixel
+    tictactoe_main.o(i.draw_board_gui) refers to tictactoe_main.o(i.fb_clear) for fb_clear
+    tictactoe_main.o(i.draw_board_gui) refers to tictactoe_main.o(i.fb_draw_line) for fb_draw_line
+    tictactoe_main.o(i.draw_board_gui) refers to tictactoe_main.o(i.get_cell_center) for get_cell_center
+    tictactoe_main.o(i.draw_board_gui) refers to tictactoe_main.o(i.draw_big_x) for draw_big_x
+    tictactoe_main.o(i.draw_board_gui) refers to tictactoe_main.o(i.draw_big_o) for draw_big_o
+    tictactoe_main.o(i.draw_board_gui) refers to tictactoe_main.o(i.fb_draw_string) for fb_draw_string
+    tictactoe_main.o(i.draw_board_gui) refers to tictactoe_main.o(i.level_label) for level_label
+    tictactoe_main.o(i.draw_board_gui) refers to tictactoe_main.o(i.draw_timer_text) for draw_timer_text
+    tictactoe_main.o(i.draw_board_gui) refers to tictactoe_main.o(i.fb_update) for fb_update
+    tictactoe_main.o(i.draw_board_gui) refers to tictactoe_main.o(.bss) for board
+    tictactoe_main.o(i.draw_board_gui) refers to tictactoe_main.o(.data) for gameMode
+    tictactoe_main.o(i.draw_main_menu) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    tictactoe_main.o(i.draw_main_menu) refers to _printf_s.o(.ARM.Collect$$_printf_percent$$00000014) for _printf_s
+    tictactoe_main.o(i.draw_main_menu) refers to _printf_str.o(.text) for _printf_str
+    tictactoe_main.o(i.draw_main_menu) refers to tictactoe_main.o(i.fb_clear) for fb_clear
+    tictactoe_main.o(i.draw_main_menu) refers to tictactoe_main.o(i.fb_draw_string) for fb_draw_string
+    tictactoe_main.o(i.draw_main_menu) refers to noretval__2sprintf.o(.text) for __2sprintf
+    tictactoe_main.o(i.draw_main_menu) refers to tictactoe_main.o(i.fb_update) for fb_update
+    tictactoe_main.o(i.draw_main_menu) refers to tictactoe_main.o(.data) for soundEnabled
+    tictactoe_main.o(i.draw_timer_text) refers to aeabi_sdiv.o(.text) for __aeabi_idivmod
+    tictactoe_main.o(i.draw_timer_text) refers to tictactoe_main.o(i.fb_clear_rect) for fb_clear_rect
+    tictactoe_main.o(i.draw_timer_text) refers to tictactoe_main.o(i.fb_draw_string) for fb_draw_string
+    tictactoe_main.o(i.draw_win_line) refers to tictactoe_main.o(i.fb_draw_thick_line) for fb_draw_thick_line
+    tictactoe_main.o(i.draw_win_line) refers to tictactoe_main.o(i.fb_update) for fb_update
+    tictactoe_main.o(i.enter_cheat_input_mode) refers to tictactoe_main.o(i.stop_turn_timer) for stop_turn_timer
+    tictactoe_main.o(i.enter_cheat_input_mode) refers to tictactoe_main.o(i.fb_clear_rect) for fb_clear_rect
+    tictactoe_main.o(i.enter_cheat_input_mode) refers to tictactoe_main.o(i.fb_draw_string) for fb_draw_string
+    tictactoe_main.o(i.enter_cheat_input_mode) refers to tictactoe_main.o(i.fb_update) for fb_update
+    tictactoe_main.o(i.enter_cheat_input_mode) refers to tictactoe_main.o(i.play_tone) for play_tone
+    tictactoe_main.o(i.enter_cheat_input_mode) refers to tictactoe_main.o(i.get_key) for get_key
+    tictactoe_main.o(i.enter_cheat_input_mode) refers to tictactoe_main.o(i.draw_board_gui) for draw_board_gui
+    tictactoe_main.o(i.enter_cheat_input_mode) refers to tictactoe_main.o(i.start_turn_timer) for start_turn_timer
+    tictactoe_main.o(i.enter_cheat_input_mode) refers to tictactoe_main.o(.data) for menuRequest
+    tictactoe_main.o(i.enter_cheat_input_mode) refers to tictactoe_main.o(.constdata) for seq
+    tictactoe_main.o(i.execute_cheat_win) refers to tictactoe_main.o(.bss) for board
+    tictactoe_main.o(i.execute_cheat_win) refers to tictactoe_main.o(.constdata) for LINES
+    tictactoe_main.o(i.fb_clear) refers to rt_memclr.o(.text) for __aeabi_memclr
+    tictactoe_main.o(i.fb_clear) refers to tictactoe_main.o(.bss) for fb
+    tictactoe_main.o(i.fb_clear_rect) refers to tictactoe_main.o(i.fb_set_pixel) for fb_set_pixel
+    tictactoe_main.o(i.fb_draw_char) refers to tictactoe_main.o(i.fb_set_pixel) for fb_set_pixel
+    tictactoe_main.o(i.fb_draw_char) refers to tictactoe_main.o(.constdata) for FONT5x7
+    tictactoe_main.o(i.fb_draw_line) refers to tictactoe_main.o(i.fb_set_pixel) for fb_set_pixel
+    tictactoe_main.o(i.fb_draw_string) refers to tictactoe_main.o(i.fb_draw_char) for fb_draw_char
+    tictactoe_main.o(i.fb_draw_thick_line) refers to tictactoe_main.o(i.fb_draw_line) for fb_draw_line
+    tictactoe_main.o(i.fb_set_pixel) refers to tictactoe_main.o(.bss) for fb
+    tictactoe_main.o(i.fb_update) refers to lcd_driver.o(i.SetPACA) for SetPACA
+    tictactoe_main.o(i.fb_update) refers to lcd_driver.o(i.WriteData) for WriteData
+    tictactoe_main.o(i.fb_update) refers to tictactoe_main.o(.bss) for fb
+    tictactoe_main.o(i.find_winning_move) refers to tictactoe_main.o(i.get_winning_line) for get_winning_line
+    tictactoe_main.o(i.find_winning_move) refers to tictactoe_main.o(.bss) for board
+    tictactoe_main.o(i.get_cell_center) refers to aeabi_sdiv.o(.text) for __aeabi_idivmod
+    tictactoe_main.o(i.get_key) refers to tictactoe_main.o(i.read_key_once) for read_key_once
+    tictactoe_main.o(i.get_key) refers to tictactoe_main.o(i.delay_us) for delay_us
+    tictactoe_main.o(i.get_key) refers to tictactoe_main.o(.data) for menuRequest
+    tictactoe_main.o(i.get_key_timed) refers to tictactoe_main.o(i.draw_timer_text) for draw_timer_text
+    tictactoe_main.o(i.get_key_timed) refers to tictactoe_main.o(i.fb_update) for fb_update
+    tictactoe_main.o(i.get_key_timed) refers to tictactoe_main.o(i.play_tone) for play_tone
+    tictactoe_main.o(i.get_key_timed) refers to tictactoe_main.o(i.read_key_with_longpress_5) for read_key_with_longpress_5
+    tictactoe_main.o(i.get_key_timed) refers to tictactoe_main.o(i.delay_us) for delay_us
+    tictactoe_main.o(i.get_key_timed) refers to tictactoe_main.o(.data) for menuRequest
+    tictactoe_main.o(i.get_winning_line) refers to tictactoe_main.o(.constdata) for LINES
+    tictactoe_main.o(i.get_winning_line) refers to tictactoe_main.o(.bss) for board
+    tictactoe_main.o(i.human_turn) refers to tictactoe_main.o(i.start_turn_timer) for start_turn_timer
+    tictactoe_main.o(i.human_turn) refers to tictactoe_main.o(i.draw_timer_text) for draw_timer_text
+    tictactoe_main.o(i.human_turn) refers to tictactoe_main.o(i.fb_update) for fb_update
+    tictactoe_main.o(i.human_turn) refers to tictactoe_main.o(i.get_key_timed) for get_key_timed
+    tictactoe_main.o(i.human_turn) refers to tictactoe_main.o(i.enter_cheat_input_mode) for enter_cheat_input_mode
+    tictactoe_main.o(i.human_turn) refers to tictactoe_main.o(i.execute_cheat_win) for execute_cheat_win
+    tictactoe_main.o(i.human_turn) refers to tictactoe_main.o(i.play_tone) for play_tone
+    tictactoe_main.o(i.human_turn) refers to tictactoe_main.o(i.stop_turn_timer) for stop_turn_timer
+    tictactoe_main.o(i.human_turn) refers to tictactoe_main.o(i.draw_board_gui) for draw_board_gui
+    tictactoe_main.o(i.human_turn) refers to tictactoe_main.o(i.delay_us) for delay_us
+    tictactoe_main.o(i.human_turn) refers to tictactoe_main.o(.data) for timeLeft
+    tictactoe_main.o(i.human_turn) refers to tictactoe_main.o(.bss) for board
+    tictactoe_main.o(i.level_label) refers to tictactoe_main.o(.data) for aiLevel
+    tictactoe_main.o(i.main) refers to drvsys.o(i.DrvSYS_Open) for DrvSYS_Open
+    tictactoe_main.o(i.main) refers to lcd_driver.o(i.Initial_pannel) for Initial_pannel
+    tictactoe_main.o(i.main) refers to tictactoe_main.o(i.OpenKeyPad) for OpenKeyPad
+    tictactoe_main.o(i.main) refers to tictactoe_main.o(i.buzzer_init) for buzzer_init
+    tictactoe_main.o(i.main) refers to drvgpio.o(i.DrvGPIO_Open) for DrvGPIO_Open
+    tictactoe_main.o(i.main) refers to drvgpio.o(i.DrvGPIO_SetBit) for DrvGPIO_SetBit
+    tictactoe_main.o(i.main) refers to seven_segment.o(i.close_seven_segment) for close_seven_segment
+    tictactoe_main.o(i.main) refers to tictactoe_main.o(i.Init_Timer0) for Init_Timer0
+    tictactoe_main.o(i.main) refers to tictactoe_main.o(i.Init_MenuButton) for Init_MenuButton
+    tictactoe_main.o(i.main) refers to tictactoe_main.o(i.update_score) for update_score
+    tictactoe_main.o(i.main) refers to tictactoe_main.o(i.update_streak_leds) for update_streak_leds
+    tictactoe_main.o(i.main) refers to tictactoe_main.o(i.show_menu) for show_menu
+    tictactoe_main.o(i.main) refers to rand.o(.text) for srand
+    tictactoe_main.o(i.main) refers to tictactoe_main.o(i.play_round) for play_round
+    tictactoe_main.o(i.main) refers to tictactoe_main.o(.data) for seedCnt
+    tictactoe_main.o(i.minimax) refers to tictactoe_main.o(i.get_winning_line) for get_winning_line
+    tictactoe_main.o(i.minimax) refers to tictactoe_main.o(i.board_full) for board_full
+    tictactoe_main.o(i.minimax) refers to tictactoe_main.o(.constdata) for SEARCH_ORDER
+    tictactoe_main.o(i.minimax) refers to tictactoe_main.o(.bss) for board
+    tictactoe_main.o(i.play_round) refers to rt_memclr.o(.text) for __aeabi_memclr
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.rgb_set) for rgb_set
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.draw_board_gui) for draw_board_gui
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.human_turn) for human_turn
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.delay_us) for delay_us
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.robot_move) for robot_move
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.play_tone) for play_tone
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.get_winning_line) for get_winning_line
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.draw_win_line) for draw_win_line
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.update_score) for update_score
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.update_streak_leds) for update_streak_leds
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.win_celebration) for win_celebration
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.show_status) for show_status
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.board_full) for board_full
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(i.get_key) for get_key
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(.bss) for board
+    tictactoe_main.o(i.play_round) refers to tictactoe_main.o(.data) for gameMode
+    tictactoe_main.o(i.play_tone) refers to drvgpio.o(i.DrvGPIO_SetBit) for DrvGPIO_SetBit
+    tictactoe_main.o(i.play_tone) refers to tictactoe_main.o(i.delay_us) for delay_us
+    tictactoe_main.o(i.play_tone) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    tictactoe_main.o(i.play_tone) refers to drvgpio.o(i.DrvGPIO_ClrBit) for DrvGPIO_ClrBit
+    tictactoe_main.o(i.play_tone) refers to drvsys.o(i.DrvSYS_Delay) for DrvSYS_Delay
+    tictactoe_main.o(i.play_tone) refers to tictactoe_main.o(.data) for soundEnabled
+    tictactoe_main.o(i.random_empty) refers to rand.o(.emb_text) for rand
+    tictactoe_main.o(i.random_empty) refers to aeabi_sdiv.o(.text) for __aeabi_idivmod
+    tictactoe_main.o(i.random_empty) refers to tictactoe_main.o(.bss) for board
+    tictactoe_main.o(i.read_key_once) refers to tictactoe_main.o(i.ScanKey) for ScanKey
+    tictactoe_main.o(i.read_key_once) refers to tictactoe_main.o(i.delay_us) for delay_us
+    tictactoe_main.o(i.read_key_with_longpress_5) refers to tictactoe_main.o(i.ScanKey) for ScanKey
+    tictactoe_main.o(i.read_key_with_longpress_5) refers to tictactoe_main.o(i.delay_us) for delay_us
+    tictactoe_main.o(i.read_key_with_longpress_5) refers to tictactoe_main.o(.data) for gameMode
+    tictactoe_main.o(i.reset_scores) refers to tictactoe_main.o(i.update_score) for update_score
+    tictactoe_main.o(i.reset_scores) refers to tictactoe_main.o(i.update_streak_leds) for update_streak_leds
+    tictactoe_main.o(i.reset_scores) refers to tictactoe_main.o(.data) for userScore
+    tictactoe_main.o(i.rgb_set) refers to drvgpio.o(i.DrvGPIO_SetBit) for DrvGPIO_SetBit
+    tictactoe_main.o(i.rgb_set) refers to drvgpio.o(i.DrvGPIO_ClrBit) for DrvGPIO_ClrBit
+    tictactoe_main.o(i.robot_move) refers to tictactoe_main.o(i.robot_move_easy) for robot_move_easy
+    tictactoe_main.o(i.robot_move) refers to tictactoe_main.o(i.robot_move_hard) for robot_move_hard
+    tictactoe_main.o(i.robot_move) refers to tictactoe_main.o(i.robot_move_normal) for robot_move_normal
+    tictactoe_main.o(i.robot_move) refers to tictactoe_main.o(.data) for aiLevel
+    tictactoe_main.o(i.robot_move_easy) refers to tictactoe_main.o(i.find_winning_move) for find_winning_move
+    tictactoe_main.o(i.robot_move_easy) refers to tictactoe_main.o(i.random_empty) for random_empty
+    tictactoe_main.o(i.robot_move_easy) refers to tictactoe_main.o(.constdata) for all
+    tictactoe_main.o(i.robot_move_hard) refers to tictactoe_main.o(i.minimax) for minimax
+    tictactoe_main.o(i.robot_move_hard) refers to rand.o(.emb_text) for rand
+    tictactoe_main.o(i.robot_move_hard) refers to aeabi_sdiv.o(.text) for __aeabi_idivmod
+    tictactoe_main.o(i.robot_move_hard) refers to tictactoe_main.o(.constdata) for SEARCH_ORDER
+    tictactoe_main.o(i.robot_move_hard) refers to tictactoe_main.o(.bss) for board
+    tictactoe_main.o(i.robot_move_normal) refers to tictactoe_main.o(i.find_winning_move) for find_winning_move
+    tictactoe_main.o(i.robot_move_normal) refers to rand.o(.emb_text) for rand
+    tictactoe_main.o(i.robot_move_normal) refers to tictactoe_main.o(i.random_empty) for random_empty
+    tictactoe_main.o(i.robot_move_normal) refers to tictactoe_main.o(.bss) for board
+    tictactoe_main.o(i.robot_move_normal) refers to tictactoe_main.o(.constdata) for corners
+    tictactoe_main.o(i.show_level_menu) refers to tictactoe_main.o(i.fb_clear) for fb_clear
+    tictactoe_main.o(i.show_level_menu) refers to tictactoe_main.o(i.fb_draw_string) for fb_draw_string
+    tictactoe_main.o(i.show_level_menu) refers to tictactoe_main.o(i.fb_update) for fb_update
+    tictactoe_main.o(i.show_level_menu) refers to tictactoe_main.o(i.get_key) for get_key
+    tictactoe_main.o(i.show_level_menu) refers to tictactoe_main.o(i.play_tone) for play_tone
+    tictactoe_main.o(i.show_level_menu) refers to tictactoe_main.o(.data) for menuRequest
+    tictactoe_main.o(i.show_menu) refers to tictactoe_main.o(i.stop_turn_timer) for stop_turn_timer
+    tictactoe_main.o(i.show_menu) refers to tictactoe_main.o(i.rgb_set) for rgb_set
+    tictactoe_main.o(i.show_menu) refers to tictactoe_main.o(i.delay_us) for delay_us
+    tictactoe_main.o(i.show_menu) refers to tictactoe_main.o(i.draw_main_menu) for draw_main_menu
+    tictactoe_main.o(i.show_menu) refers to tictactoe_main.o(i.get_key) for get_key
+    tictactoe_main.o(i.show_menu) refers to tictactoe_main.o(i.show_level_menu) for show_level_menu
+    tictactoe_main.o(i.show_menu) refers to tictactoe_main.o(i.reset_scores) for reset_scores
+    tictactoe_main.o(i.show_menu) refers to tictactoe_main.o(i.play_tone) for play_tone
+    tictactoe_main.o(i.show_menu) refers to tictactoe_main.o(.data) for menuRequest
+    tictactoe_main.o(i.show_status) refers to tictactoe_main.o(i.fb_clear_rect) for fb_clear_rect
+    tictactoe_main.o(i.show_status) refers to tictactoe_main.o(i.fb_draw_string) for fb_draw_string
+    tictactoe_main.o(i.show_status) refers to tictactoe_main.o(i.fb_update) for fb_update
+    tictactoe_main.o(i.start_turn_timer) refers to tictactoe_main.o(.data) for timerRunning
+    tictactoe_main.o(i.stop_turn_timer) refers to tictactoe_main.o(.data) for timerRunning
+    tictactoe_main.o(i.update_score) refers to aeabi_sdiv.o(.text) for __aeabi_idivmod
+    tictactoe_main.o(i.update_score) refers to tictactoe_main.o(.data) for robotScore
+    tictactoe_main.o(i.update_streak_leds) refers to drvgpio.o(i.DrvGPIO_ClrBit) for DrvGPIO_ClrBit
+    tictactoe_main.o(i.update_streak_leds) refers to drvgpio.o(i.DrvGPIO_SetBit) for DrvGPIO_SetBit
+    tictactoe_main.o(i.update_streak_leds) refers to tictactoe_main.o(.data) for winStreak
+    tictactoe_main.o(i.win_celebration) refers to aeabi_sdiv.o(.text) for __aeabi_idivmod
+    tictactoe_main.o(i.win_celebration) refers to tictactoe_main.o(i.rgb_set) for rgb_set
+    tictactoe_main.o(i.win_celebration) refers to tictactoe_main.o(i.play_tone) for play_tone
+    tictactoe_main.o(i.win_celebration) refers to tictactoe_main.o(.constdata) for melody
+    lcd_driver.o(i.Disable_Buzzer) refers to drvgpio.o(i.DrvGPIO_Open) for DrvGPIO_Open
+    lcd_driver.o(i.Disable_Buzzer) refers to drvgpio.o(i.DrvGPIO_SetBit) for DrvGPIO_SetBit
+    lcd_driver.o(i.Initial_pannel) refers to lcd_driver.o(.data) for SPI_PORT
+    lcd_driver.o(i.SetPACA) refers to lcd_driver.o(.data) for SPI_PORT
+    lcd_driver.o(i.Show_Word) refers to lcd_driver.o(i.SetPACA) for SetPACA
+    lcd_driver.o(i.Show_Word) refers to lcd_driver.o(i.WriteData) for WriteData
+    lcd_driver.o(i.Show_Word) refers to ascii_table.o(.data) for Ascii
+    lcd_driver.o(i.WriteData) refers to lcd_driver.o(.data) for SPI_PORT
+    lcd_driver.o(i.clr_all_pannal) refers to lcd_driver.o(i.SetPACA) for SetPACA
+    lcd_driver.o(i.clr_all_pannal) refers to lcd_driver.o(i.WriteData) for WriteData
+    lcd_driver.o(i.print_lcd) refers to lcd_driver.o(i.Show_Word) for Show_Word
+    seven_segment.o(i.close_seven_segment) refers to drvgpio.o(i.DrvGPIO_ClrBit) for DrvGPIO_ClrBit
+    seven_segment.o(i.show_seven_segment) refers to drvgpio.o(i.DrvGPIO_SetBit) for DrvGPIO_SetBit
+    seven_segment.o(i.show_seven_segment) refers to drvgpio.o(i.DrvGPIO_ClrBit) for DrvGPIO_ClrBit
+    seven_segment.o(i.show_seven_segment) refers to seven_segment.o(.data) for SEG_BUF
+    drvgpio.o(i.DrvGPIO_ClrPortMask) refers to drvgpio.o(i.DrvGPIO_GetPortMask) for DrvGPIO_GetPortMask
+    drvgpio.o(i.DrvGPIO_DisableEINT0) refers to drvgpio.o(i.NVIC_DisableIRQ) for NVIC_DisableIRQ
+    drvgpio.o(i.DrvGPIO_DisableEINT1) refers to drvgpio.o(i.NVIC_DisableIRQ) for NVIC_DisableIRQ
+    drvgpio.o(i.DrvGPIO_DisableInt) refers to drvgpio.o(i.NVIC_DisableIRQ) for NVIC_DisableIRQ
+    drvgpio.o(i.DrvGPIO_EnableEINT0) refers to drvgpio.o(i.NVIC_SetPriority) for NVIC_SetPriority
+    drvgpio.o(i.DrvGPIO_EnableEINT0) refers to drvgpio.o(i.NVIC_EnableIRQ) for NVIC_EnableIRQ
+    drvgpio.o(i.DrvGPIO_EnableEINT0) refers to drvgpio.o(.data) for _pfEINT0Callback
+    drvgpio.o(i.DrvGPIO_EnableEINT1) refers to drvgpio.o(i.NVIC_SetPriority) for NVIC_SetPriority
+    drvgpio.o(i.DrvGPIO_EnableEINT1) refers to drvgpio.o(i.NVIC_EnableIRQ) for NVIC_EnableIRQ
+    drvgpio.o(i.DrvGPIO_EnableEINT1) refers to drvgpio.o(.data) for _pfEINT1Callback
+    drvgpio.o(i.DrvGPIO_EnableInt) refers to drvgpio.o(i.NVIC_SetPriority) for NVIC_SetPriority
+    drvgpio.o(i.DrvGPIO_EnableInt) refers to drvgpio.o(i.NVIC_EnableIRQ) for NVIC_EnableIRQ
+    drvgpio.o(i.DrvGPIO_InitFunction) refers to drvgpio.o(i.__ARM_common_switch8) for __ARM_common_switch8
+    drvgpio.o(i.DrvGPIO_SetIntCallback) refers to drvgpio.o(.data) for _pfGPABCallback
+    drvgpio.o(i.DrvGPIO_SetPortMask) refers to drvgpio.o(i.DrvGPIO_GetPortMask) for DrvGPIO_GetPortMask
+    drvgpio.o(i.EINT0_IRQHandler) refers to drvgpio.o(.data) for _pfEINT0Callback
+    drvgpio.o(i.EINT1_IRQHandler) refers to drvgpio.o(.data) for _pfEINT1Callback
+    drvgpio.o(i.GPAB_IRQHandler) refers to drvgpio.o(.data) for _pfGPABCallback
+    drvgpio.o(i.GPCDE_IRQHandler) refers to drvgpio.o(.data) for _pfGPCDECallback
+    drvsys.o(i.BOD_IRQHandler) refers to drvsys.o(.data) for BOD_callbackFn
+    drvsys.o(i.DrvSYS_Delay) refers to system_nuc1xx.o(.data) for CyclesPerUs
+    drvsys.o(i.DrvSYS_GetChipClockSourceStatus) refers to drvgpio.o(i.__ARM_common_switch8) for __ARM_common_switch8
+    drvsys.o(i.DrvSYS_GetHCLKFreq) refers to drvsys.o(i.DrvSYS_GetPLLClockFreq) for DrvSYS_GetPLLClockFreq
+    drvsys.o(i.DrvSYS_GetHCLKFreq) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    drvsys.o(i.DrvSYS_GetPLLClockFreq) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    drvsys.o(i.DrvSYS_GetPLLClockFreq) refers to drvsys.o(.constdata) for .constdata
+    drvsys.o(i.DrvSYS_GetPLLContent) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    drvsys.o(i.DrvSYS_Open) refers to drvsys.o(i.DrvSYS_IsProtectedRegLocked) for DrvSYS_IsProtectedRegLocked
+    drvsys.o(i.DrvSYS_Open) refers to drvsys.o(i.DrvSYS_GetPLLContent) for DrvSYS_GetPLLContent
+    drvsys.o(i.DrvSYS_Open) refers to drvsys.o(i.DrvSYS_SetPLLContent) for DrvSYS_SetPLLContent
+    drvsys.o(i.DrvSYS_Open) refers to drvsys.o(i.DrvSYS_SelectHCLKSource) for DrvSYS_SelectHCLKSource
+    drvsys.o(i.DrvSYS_SelectHCLKSource) refers to system_nuc1xx.o(i.SystemCoreClockUpdate) for SystemCoreClockUpdate
+    drvsys.o(i.DrvSYS_SelectIPClockSource) refers to drvgpio.o(i.__ARM_common_switch8) for __ARM_common_switch8
+    drvsys.o(i.DrvSYS_SetBODFunction) refers to drvsys.o(i.NVIC_DisableIRQ) for NVIC_DisableIRQ
+    drvsys.o(i.DrvSYS_SetBODFunction) refers to drvsys.o(i.NVIC_SetPriority) for NVIC_SetPriority
+    drvsys.o(i.DrvSYS_SetBODFunction) refers to drvsys.o(i.NVIC_EnableIRQ) for NVIC_EnableIRQ
+    drvsys.o(i.DrvSYS_SetBODFunction) refers to drvsys.o(.data) for BOD_callbackFn
+    drvsys.o(i.DrvSYS_SetClockDivider) refers to system_nuc1xx.o(i.SystemCoreClockUpdate) for SystemCoreClockUpdate
+    drvsys.o(i.DrvSYS_SetFreqDividerOutput) refers to drvsys.o(i.DrvSYS_SetIPClock) for DrvSYS_SetIPClock
+    drvsys.o(i.DrvSYS_SetPowerDownWakeUpInt) refers to drvsys.o(i.NVIC_SetPriority) for NVIC_SetPriority
+    drvsys.o(i.DrvSYS_SetPowerDownWakeUpInt) refers to drvsys.o(i.NVIC_EnableIRQ) for NVIC_EnableIRQ
+    drvsys.o(i.DrvSYS_SetPowerDownWakeUpInt) refers to drvsys.o(i.NVIC_DisableIRQ) for NVIC_DisableIRQ
+    drvsys.o(i.DrvSYS_SetPowerDownWakeUpInt) refers to drvsys.o(.data) for PWRWU_callbackFn
+    drvsys.o(i.PWRWU_IRQHandler) refers to drvsys.o(.data) for PWRWU_callbackFn
+    drvspi.o(i.DrvSPI_3WireAbort) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_BurstRead) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_BurstTransfer) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_BurstWrite) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_Close) refers to drvspi.o(i.NVIC_DisableIRQ) for NVIC_DisableIRQ
+    drvspi.o(i.DrvSPI_Close) refers to drvspi.o(.bss) for g_sSpiHandler
+    drvspi.o(i.DrvSPI_Close) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_Clr3WireStartIntFlag) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_ClrGo) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_ClrIntFlag) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_ClrSS) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_Disable3Wire) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_Disable3WireStartInt) refers to drvspi.o(i.NVIC_DisableIRQ) for NVIC_DisableIRQ
+    drvspi.o(i.DrvSPI_Disable3WireStartInt) refers to drvspi.o(.bss) for g_sSpiHandler
+    drvspi.o(i.DrvSPI_Disable3WireStartInt) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_DisableAutoSS) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_DisableDivOne) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_DisableInt) refers to drvspi.o(i.NVIC_DisableIRQ) for NVIC_DisableIRQ
+    drvspi.o(i.DrvSPI_DisableInt) refers to drvspi.o(.bss) for g_sSpiHandler
+    drvspi.o(i.DrvSPI_DisableInt) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_DumpRxRegister) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_Enable3Wire) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_Enable3WireStartInt) refers to drvspi.o(i.NVIC_SetPriority) for NVIC_SetPriority
+    drvspi.o(i.DrvSPI_Enable3WireStartInt) refers to drvspi.o(i.NVIC_EnableIRQ) for NVIC_EnableIRQ
+    drvspi.o(i.DrvSPI_Enable3WireStartInt) refers to drvspi.o(.bss) for g_sSpiHandler
+    drvspi.o(i.DrvSPI_Enable3WireStartInt) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_EnableAutoSS) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_EnableDivOne) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_EnableInt) refers to drvspi.o(i.NVIC_SetPriority) for NVIC_SetPriority
+    drvspi.o(i.DrvSPI_EnableInt) refers to drvspi.o(i.NVIC_EnableIRQ) for NVIC_EnableIRQ
+    drvspi.o(i.DrvSPI_EnableInt) refers to drvspi.o(.bss) for g_sSpiHandler
+    drvspi.o(i.DrvSPI_EnableInt) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_Get3WireStartIntFlag) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_GetClock1Freq) refers to drvsys.o(i.DrvSYS_GetHCLKFreq) for DrvSYS_GetHCLKFreq
+    drvspi.o(i.DrvSPI_GetClock1Freq) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    drvspi.o(i.DrvSPI_GetClock1Freq) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_GetClock2Freq) refers to drvsys.o(i.DrvSYS_GetHCLKFreq) for DrvSYS_GetHCLKFreq
+    drvspi.o(i.DrvSPI_GetClock2Freq) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    drvspi.o(i.DrvSPI_GetClock2Freq) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_GetIntFlag) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_GetLevelTriggerStatus) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_IsBusy) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_Open) refers to drvspi.o(.bss) for g_sSpiHandler
+    drvspi.o(i.DrvSPI_Open) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_Set2BitTransferMode) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SetBitLength) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SetByteReorder) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SetClockFreq) refers to drvsys.o(i.DrvSYS_GetHCLKFreq) for DrvSYS_GetHCLKFreq
+    drvspi.o(i.DrvSPI_SetClockFreq) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    drvspi.o(i.DrvSPI_SetClockFreq) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SetEndian) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SetGo) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SetPDMA) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SetSS) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SetSlaveSelectActiveLevel) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SetSuspendCycle) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SetTriggerMode) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SetTxRegister) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SetVariableClockFunction) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SingleRead) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.DrvSPI_SingleWrite) refers to drvspi.o(.data) for SPI_PORT
+    drvspi.o(i.SPI0_IRQHandler) refers to drvspi.o(.bss) for g_sSpiHandler
+    drvspi.o(i.SPI1_IRQHandler) refers to drvspi.o(.bss) for g_sSpiHandler
+    drvspi.o(i.SPI2_IRQHandler) refers to drvspi.o(.bss) for g_sSpiHandler
+    drvspi.o(i.SPI3_IRQHandler) refers to drvspi.o(.bss) for g_sSpiHandler
+    drvtimer.o(i.CalTimerInitValue) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    drvtimer.o(i.DrvTIMER_ClearCaptureIntFlag) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_ClearTimerEvent) refers to drvtimer.o(.bss) for tTime0Event
+    drvtimer.o(i.DrvTIMER_ClearTimerEvent) refers to drvtimer.o(.data) for uTime0EventCount
+    drvtimer.o(i.DrvTIMER_Close) refers to drvtimer.o(i.DrvTIMER_DisableInt) for DrvTIMER_DisableInt
+    drvtimer.o(i.DrvTIMER_Close) refers to drvtimer.o(.data) for bIsTimer0Used
+    drvtimer.o(i.DrvTIMER_CloseCapture) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_Delay) refers to drvtimer.o(i.DrvTIMER_GetIntTicks) for DrvTIMER_GetIntTicks
+    drvtimer.o(i.DrvTIMER_DisableCapture) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_DisableCaptureDebounce) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_DisableCaptureInt) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_DisableCounterDebounce) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_DisableInt) refers to drvtimer.o(i.NVIC_DisableIRQ) for NVIC_DisableIRQ
+    drvtimer.o(i.DrvTIMER_DisableInt) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_EnableCapture) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_EnableCaptureDebounce) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_EnableCaptureInt) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_EnableCounterDebounce) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_EnableInt) refers to drvtimer.o(i.NVIC_SetPriority) for NVIC_SetPriority
+    drvtimer.o(i.DrvTIMER_EnableInt) refers to drvtimer.o(i.NVIC_EnableIRQ) for NVIC_EnableIRQ
+    drvtimer.o(i.DrvTIMER_EnableInt) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_GetCaptureData) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_GetCaptureIntFlag) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_GetCounters) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_GetIntTicks) refers to drvtimer.o(.data) for uTimer0Tick
+    drvtimer.o(i.DrvTIMER_Init) refers to drvtimer.o(.data) for bIsTimer0Initial
+    drvtimer.o(i.DrvTIMER_Open) refers to drvtimer.o(i.GetTimerClock) for GetTimerClock
+    drvtimer.o(i.DrvTIMER_Open) refers to drvtimer.o(i.CalTimerInitValue) for CalTimerInitValue
+    drvtimer.o(i.DrvTIMER_Open) refers to drvgpio.o(i.DrvGPIO_InitFunction) for DrvGPIO_InitFunction
+    drvtimer.o(i.DrvTIMER_Open) refers to drvtimer.o(.data) for bIsTimer0Initial
+    drvtimer.o(i.DrvTIMER_Open) refers to drvtimer.o(.bss) for tTime0Event
+    drvtimer.o(i.DrvTIMER_OpenCapture) refers to drvsys.o(i.DrvSYS_SelectIPClockSource) for DrvSYS_SelectIPClockSource
+    drvtimer.o(i.DrvTIMER_OpenCapture) refers to drvgpio.o(i.DrvGPIO_InitFunction) for DrvGPIO_InitFunction
+    drvtimer.o(i.DrvTIMER_OpenCapture) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_OpenCounter) refers to drvsys.o(i.DrvSYS_SelectIPClockSource) for DrvSYS_SelectIPClockSource
+    drvtimer.o(i.DrvTIMER_OpenCounter) refers to drvgpio.o(i.DrvGPIO_InitFunction) for DrvGPIO_InitFunction
+    drvtimer.o(i.DrvTIMER_OpenCounter) refers to drvtimer.o(.data) for bIsTimer0Initial
+    drvtimer.o(i.DrvTIMER_OpenCounter) refers to drvtimer.o(.bss) for tTime0Event
+    drvtimer.o(i.DrvTIMER_OpenCounter) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_ResetIntTicks) refers to drvtimer.o(.data) for uTimer0Tick
+    drvtimer.o(i.DrvTIMER_SelectCaptureEdge) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_SelectCounterDetectPhase) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_SelectExternalMode) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_SetTimerEvent) refers to drvtimer.o(.data) for uTime0EventCount
+    drvtimer.o(i.DrvTIMER_SetTimerEvent) refers to drvtimer.o(.bss) for tTime0Event
+    drvtimer.o(i.DrvTIMER_Start) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvTIMER_StartCounter) refers to drvtimer.o(.constdata) for CH_OFFSET
+    drvtimer.o(i.DrvWDT_Close) refers to drvtimer.o(i.DrvWDT_Ioctl) for DrvWDT_Ioctl
+    drvtimer.o(i.DrvWDT_Close) refers to drvsys.o(i.DrvSYS_GetHCLKFreq) for DrvSYS_GetHCLKFreq
+    drvtimer.o(i.DrvWDT_InstallISR) refers to drvtimer.o(.data) for fnCallBack_WDT
+    drvtimer.o(i.DrvWDT_Ioctl) refers to drvgpio.o(i.__ARM_common_switch8) for __ARM_common_switch8
+    drvtimer.o(i.DrvWDT_Ioctl) refers to drvtimer.o(i.NVIC_SetPriority) for NVIC_SetPriority
+    drvtimer.o(i.DrvWDT_Ioctl) refers to drvtimer.o(i.NVIC_EnableIRQ) for NVIC_EnableIRQ
+    drvtimer.o(i.DrvWDT_Ioctl) refers to drvtimer.o(i.NVIC_DisableIRQ) for NVIC_DisableIRQ
+    drvtimer.o(i.DrvWDT_Open) refers to drvtimer.o(i.DrvWDT_Ioctl) for DrvWDT_Ioctl
+    drvtimer.o(i.GetTimerClock) refers to drvsys.o(i.DrvSYS_GetExtClockFreq) for DrvSYS_GetExtClockFreq
+    drvtimer.o(i.GetTimerClock) refers to drvsys.o(i.DrvSYS_GetHCLKFreq) for DrvSYS_GetHCLKFreq
+    drvtimer.o(i.TMR0_IRQHandler) refers to drvtimer.o(.data) for uTimer0Tick
+    drvtimer.o(i.TMR0_IRQHandler) refers to drvtimer.o(.bss) for tTime0Event
+    drvtimer.o(i.TMR1_IRQHandler) refers to drvtimer.o(.data) for uTimer1Tick
+    drvtimer.o(i.TMR1_IRQHandler) refers to drvtimer.o(.bss) for tTime1Event
+    drvtimer.o(i.TMR2_IRQHandler) refers to drvtimer.o(.data) for uTimer2Tick
+    drvtimer.o(i.TMR2_IRQHandler) refers to drvtimer.o(.bss) for tTime2Event
+    drvtimer.o(i.TMR3_IRQHandler) refers to drvtimer.o(.data) for uTimer3Tick
+    drvtimer.o(i.TMR3_IRQHandler) refers to drvtimer.o(.bss) for tTime3Event
+    drvtimer.o(i.WDT_IRQHandler) refers to drvtimer.o(.data) for fnCallBack_WDT
+    __2sprintf.o(.text) refers to _printf_char_common.o(.text) for _printf_char_common
+    __2sprintf.o(.text) refers to _sputc.o(.text) for _sputc
+    noretval__2sprintf.o(.text) refers to _printf_char_common.o(.text) for _printf_char_common
+    noretval__2sprintf.o(.text) refers to _sputc.o(.text) for _sputc
+    __printf.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    _printf_str.o(.text) refers (Special) to _printf_char.o(.text) for _printf_cs_common
+    __printf_flags.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags.o(.text) refers to __printf_flags.o(.constdata) for .constdata
+    __printf_ss.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags_ss.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags_ss.o(.text) refers to __printf_flags_ss.o(.constdata) for .constdata
+    __printf_wp.o(.text) refers to __printf_wp.o(i._is_digit) for _is_digit
+    __printf_wp.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags_wp.o(.text) refers to __printf_wp.o(i._is_digit) for _is_digit
+    __printf_flags_wp.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags_wp.o(.text) refers to __printf_flags_wp.o(.constdata) for .constdata
+    __printf_ss_wp.o(.text) refers to __printf_wp.o(i._is_digit) for _is_digit
+    __printf_ss_wp.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags_ss_wp.o(.text) refers to __printf_wp.o(i._is_digit) for _is_digit
+    __printf_flags_ss_wp.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags_ss_wp.o(.text) refers to __printf_flags_ss_wp.o(.constdata) for .constdata
+    _printf_s.o(.ARM.Collect$$_printf_percent$$00000014) refers (Weak) to _printf_char.o(.text) for _printf_string
+    _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) refers (Special) to _printf_percent_end.o(.ARM.Collect$$_printf_percent$$00000017) for _printf_percent_end
+    rand.o(.emb_text) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000009) for __rt_lib_init_rand_2
+    rand.o(.emb_text) refers to rand.o(.text) for _rand_init
+    rand.o(.emb_text) refers to rand.o(.bss) for _random_number_data
+    rand.o(.text) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000009) for __rt_lib_init_rand_2
+    rand.o(.text) refers to rand.o(.bss) for .bss
+    rand.o(.bss) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000009) for __rt_lib_init_rand_2
+    __main.o(!!!main) refers to rtentry.o(.ARM.Collect$$rtentry$$00000000) for __rt_entry
+    rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to rtentry2.o(.ARM.Collect$$rtentry$$0000000A) for __rt_entry_li
+    rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to rtentry2.o(.ARM.Collect$$rtentry$$0000000D) for __rt_entry_main
+    rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to rtentry2.o(.ARM.Collect$$rtentry$$0000000C) for __rt_entry_postli_1
+    rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to rtentry2.o(.ARM.Collect$$rtentry$$00000009) for __rt_entry_postsh_1
+    rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to rtentry2.o(.ARM.Collect$$rtentry$$00000002) for __rt_entry_presh_1
+    rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to rtentry4.o(.ARM.Collect$$rtentry$$00000004) for __rt_entry_sh
+    aeabi_idiv0_sigfpe.o(.text) refers to rt_div0.o(.text) for __rt_div0
+    _printf_char_common.o(.text) refers to __printf.o(.text) for __printf
+    _printf_char.o(.text) refers (Weak) to _printf_str.o(.text) for _printf_str
+    libinit2.o(.ARM.Collect$$libinit$$00000009) refers (Weak) to rand.o(.text) for _rand_init
+    libinit2.o(.ARM.Collect$$libinit$$0000000C) refers to libinit2.o(.ARM.Collect$$libinit$$0000000B) for .ARM.Collect$$libinit$$0000000B
+    libinit2.o(.ARM.Collect$$libinit$$0000000E) refers to libinit2.o(.ARM.Collect$$libinit$$0000000B) for .ARM.Collect$$libinit$$0000000B
+    libinit2.o(.ARM.Collect$$libinit$$00000010) refers to libinit2.o(.ARM.Collect$$libinit$$0000000B) for .ARM.Collect$$libinit$$0000000B
+    libinit2.o(.ARM.Collect$$libinit$$00000012) refers to libinit2.o(.ARM.Collect$$libinit$$0000000B) for .ARM.Collect$$libinit$$0000000B
+    libinit2.o(.ARM.Collect$$libinit$$00000014) refers to libinit2.o(.ARM.Collect$$libinit$$0000000B) for .ARM.Collect$$libinit$$0000000B
+    libinit2.o(.ARM.Collect$$libinit$$00000022) refers to argv_veneer.o(.text) for __ARM_argv_veneer
+    libinit2.o(.ARM.Collect$$libinit$$00000023) refers to argv_veneer.o(.text) for __ARM_argv_veneer
+    rtentry2.o(.ARM.Collect$$rtentry$$00000008) refers to boardinit2.o(.text) for _platform_post_stackheap_init
+    rtentry2.o(.ARM.Collect$$rtentry$$0000000A) refers to libinit.o(.ARM.Collect$$libinit$$00000000) for __rt_lib_init
+    rtentry2.o(.ARM.Collect$$rtentry$$0000000B) refers to boardinit3.o(.text) for _platform_post_lib_init
+    rtentry2.o(.ARM.Collect$$rtentry$$0000000D) refers to tictactoe_main.o(i.main) for main
+    rtentry2.o(.ARM.Collect$$rtentry$$0000000D) refers to exit.o(.text) for exit
+    rtentry2.o(.ARM.exidx) refers to rtentry2.o(.ARM.Collect$$rtentry$$00000001) for .ARM.Collect$$rtentry$$00000001
+    rtentry2.o(.ARM.exidx) refers to rtentry2.o(.ARM.Collect$$rtentry$$00000008) for .ARM.Collect$$rtentry$$00000008
+    rtentry2.o(.ARM.exidx) refers to rtentry2.o(.ARM.Collect$$rtentry$$0000000A) for .ARM.Collect$$rtentry$$0000000A
+    rtentry2.o(.ARM.exidx) refers to rtentry2.o(.ARM.Collect$$rtentry$$0000000B) for .ARM.Collect$$rtentry$$0000000B
+    rtentry2.o(.ARM.exidx) refers to rtentry2.o(.ARM.Collect$$rtentry$$0000000D) for .ARM.Collect$$rtentry$$0000000D
+    rtentry4.o(.ARM.Collect$$rtentry$$00000004) refers to sys_stackheap_outer.o(.text) for __user_setup_stackheap
+    rtentry4.o(.ARM.exidx) refers to rtentry4.o(.ARM.Collect$$rtentry$$00000004) for .ARM.Collect$$rtentry$$00000004
+    rt_div0.o(.text) refers to defsig_fpe_outer.o(.text) for __rt_SIGFPE
+    sys_stackheap_outer.o(.text) refers to libspace.o(.text) for __user_perproc_libspace
+    sys_stackheap_outer.o(.text) refers to startup_nuc1xx.o(.text) for __user_initial_stackheap
+    sys_stackheap_outer.o(__vectab_stack_and_reset_area) refers to tempstk.o(.text) for __temporary_stack_top
+    sys_stackheap_outer.o(__vectab_stack_and_reset_area) refers to __main.o(!!!main) for __main
+    exit.o(.text) refers to rtexit.o(.ARM.Collect$$rtexit$$00000000) for __rt_exit
+    defsig_fpe_outer.o(.text) refers to defsig_fpe_inner.o(.text) for __rt_SIGFPE_inner
+    defsig_fpe_outer.o(.text) refers to defsig_exit.o(.text) for __sig_exit
+    defsig_fpe_formal.o(.text) refers to rt_raise.o(.text) for __rt_raise
+    _get_argv_nomalloc.o(.text) refers (Special) to hrguard.o(.text) for __heap_region$guard
+    _get_argv_nomalloc.o(.text) refers to defsig_rtmem_outer.o(.text) for __rt_SIGRTMEM
+    _get_argv_nomalloc.o(.text) refers to sys_command.o(.text) for _sys_command_string
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000002A) for __rt_lib_init_alloca_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000028) for __rt_lib_init_argv_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000017) for __rt_lib_init_atexit_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000001D) for __rt_lib_init_clock_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000002E) for __rt_lib_init_cpp_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000002C) for __rt_lib_init_exceptions_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000001B) for __rt_lib_init_fp_trap_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000001F) for __rt_lib_init_getenv_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000006) for __rt_lib_init_heap_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000000D) for __rt_lib_init_lc_collate_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000000F) for __rt_lib_init_lc_ctype_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000011) for __rt_lib_init_lc_monetary_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000013) for __rt_lib_init_lc_numeric_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000015) for __rt_lib_init_lc_time_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000000A) for __rt_lib_init_rand_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000002F) for __rt_lib_init_return
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000019) for __rt_lib_init_signal_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000021) for __rt_lib_init_stdio_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000008) for __rt_lib_init_user_alloc_1
+    sys_command.o(.text) refers (Special) to use_no_semi.o(.text) for __I$use$semihosting
+    sys_command.o(.text) refers (Special) to indicate_semi.o(.text) for __semihosting_library_function
+    libspace.o(.text) refers to libspace.o(.bss) for __libspace_start
+    rtexit.o(.ARM.Collect$$rtexit$$00000000) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000004) for __rt_exit_exit
+    rtexit.o(.ARM.Collect$$rtexit$$00000000) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000003) for __rt_exit_ls
+    rtexit.o(.ARM.Collect$$rtexit$$00000000) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000002) for __rt_exit_prels_1
+    rtexit.o(.ARM.exidx) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000004) for __rt_exit_exit
+    rtexit.o(.ARM.exidx) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000003) for __rt_exit_ls
+    rtexit.o(.ARM.exidx) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000002) for __rt_exit_prels_1
+    rtexit.o(.ARM.exidx) refers to rtexit.o(.ARM.Collect$$rtexit$$00000000) for .ARM.Collect$$rtexit$$00000000
+    rt_raise.o(.text) refers to __raise.o(.text) for __raise
+    rt_raise.o(.text) refers to sys_exit.o(.text) for _sys_exit
+    defsig_exit.o(.text) refers to sys_exit.o(.text) for _sys_exit
+    defsig_fpe_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_rtmem_outer.o(.text) refers to defsig_rtmem_inner.o(.text) for __rt_SIGRTMEM_inner
+    defsig_rtmem_outer.o(.text) refers to defsig_exit.o(.text) for __sig_exit
+    defsig_rtmem_formal.o(.text) refers to rt_raise.o(.text) for __rt_raise
+    sys_exit.o(.text) refers (Special) to use_no_semi.o(.text) for __I$use$semihosting
+    sys_exit.o(.text) refers (Special) to indicate_semi.o(.text) for __semihosting_library_function
+    rtexit2.o(.ARM.Collect$$rtexit$$00000003) refers to libshutdown.o(.ARM.Collect$$libshutdown$$00000000) for __rt_lib_shutdown
+    rtexit2.o(.ARM.Collect$$rtexit$$00000004) refers to sys_exit.o(.text) for _sys_exit
+    rtexit2.o(.ARM.exidx) refers to rtexit2.o(.ARM.Collect$$rtexit$$00000001) for .ARM.Collect$$rtexit$$00000001
+    rtexit2.o(.ARM.exidx) refers to rtexit2.o(.ARM.Collect$$rtexit$$00000003) for .ARM.Collect$$rtexit$$00000003
+    rtexit2.o(.ARM.exidx) refers to rtexit2.o(.ARM.Collect$$rtexit$$00000004) for .ARM.Collect$$rtexit$$00000004
+    __raise.o(.text) refers to defsig.o(CL$$defsig) for __default_signal_handler
+    defsig_general.o(.text) refers to sys_wrch.o(.text) for _ttywrch
+    defsig_rtmem_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    sys_wrch.o(.text) refers (Special) to use_no_semi.o(.text) for __I$use$semihosting
+    sys_wrch.o(.text) refers (Special) to indicate_semi.o(.text) for __semihosting_library_function
+    defsig.o(CL$$defsig) refers to defsig_fpe_inner.o(.text) for __rt_SIGFPE_inner
+    defsig.o(CL$$defsig) refers to defsig_rtmem_inner.o(.text) for __rt_SIGRTMEM_inner
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000006) for __rt_lib_shutdown_fp_trap_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$0000000E) for __rt_lib_shutdown_heap_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$0000000F) for __rt_lib_shutdown_return
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000009) for __rt_lib_shutdown_signal_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000003) for __rt_lib_shutdown_stdio_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$0000000B) for __rt_lib_shutdown_user_alloc_1
+    defsig_abrt_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_rtred_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_stak_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_pvfn_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_cppl_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_segv_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_other.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+
+
+==============================================================================
+
+Removing Unused input sections from the image.
+
+    Removing core_cm0.o(.emb_text), (32 bytes).
+    Removing lcd_driver.o(i.Disable_Buzzer), (22 bytes).
+    Removing lcd_driver.o(i.Show_Word), (120 bytes).
+    Removing lcd_driver.o(i.SysTimerDelay), (36 bytes).
+    Removing lcd_driver.o(i.clr_all_pannal), (40 bytes).
+    Removing lcd_driver.o(i.print_lcd), (40 bytes).
+    Removing ascii_table.o(.data), (1520 bytes).
+    Removing drvgpio.o(i.DrvGPIO_Close), (64 bytes).
+    Removing drvgpio.o(i.DrvGPIO_ClrBitMask), (28 bytes).
+    Removing drvgpio.o(i.DrvGPIO_ClrPortMask), (28 bytes).
+    Removing drvgpio.o(i.DrvGPIO_DisableDebounce), (44 bytes).
+    Removing drvgpio.o(i.DrvGPIO_DisableDigitalInputBit), (36 bytes).
+    Removing drvgpio.o(i.DrvGPIO_DisableEINT0), (28 bytes).
+    Removing drvgpio.o(i.DrvGPIO_DisableEINT1), (28 bytes).
+    Removing drvgpio.o(i.DrvGPIO_DisableInt), (72 bytes).
+    Removing drvgpio.o(i.DrvGPIO_EnableDebounce), (48 bytes).
+    Removing drvgpio.o(i.DrvGPIO_EnableDigitalInputBit), (36 bytes).
+    Removing drvgpio.o(i.DrvGPIO_EnableEINT0), (128 bytes).
+    Removing drvgpio.o(i.DrvGPIO_EnableInt), (224 bytes).
+    Removing drvgpio.o(i.DrvGPIO_GetBitMask), (24 bytes).
+    Removing drvgpio.o(i.DrvGPIO_GetDebounceSampleCycle), (16 bytes).
+    Removing drvgpio.o(i.DrvGPIO_GetDoutBit), (36 bytes).
+    Removing drvgpio.o(i.DrvGPIO_GetIntStatus), (16 bytes).
+    Removing drvgpio.o(i.DrvGPIO_GetPortBits), (16 bytes).
+    Removing drvgpio.o(i.DrvGPIO_GetPortDoutBits), (28 bytes).
+    Removing drvgpio.o(i.DrvGPIO_GetPortMask), (16 bytes).
+    Removing drvgpio.o(i.DrvGPIO_GetVersion), (8 bytes).
+    Removing drvgpio.o(i.DrvGPIO_SetBitMask), (28 bytes).
+    Removing drvgpio.o(i.DrvGPIO_SetDebounceTime), (64 bytes).
+    Removing drvgpio.o(i.DrvGPIO_SetIntCallback), (20 bytes).
+    Removing drvgpio.o(i.DrvGPIO_SetPortBits), (20 bytes).
+    Removing drvgpio.o(i.DrvGPIO_SetPortMask), (28 bytes).
+    Removing drvgpio.o(i.NVIC_DisableIRQ), (20 bytes).
+    Removing drvsys.o(i.DrvSYS_ClearClockSwitchStatus), (20 bytes).
+    Removing drvsys.o(i.DrvSYS_ClearResetSource), (12 bytes).
+    Removing drvsys.o(i.DrvSYS_DisableBODLowPowerMode), (18 bytes).
+    Removing drvsys.o(i.DrvSYS_DisableHighPerformanceMode), (18 bytes).
+    Removing drvsys.o(i.DrvSYS_DisableLowVoltReset), (18 bytes).
+    Removing drvsys.o(i.DrvSYS_DisablePOR), (12 bytes).
+    Removing drvsys.o(i.DrvSYS_DisableTemperatureSensor), (18 bytes).
+    Removing drvsys.o(i.DrvSYS_EnableBODLowPowerMode), (20 bytes).
+    Removing drvsys.o(i.DrvSYS_EnableHighPerformanceMode), (20 bytes).
+    Removing drvsys.o(i.DrvSYS_EnableLowVoltReset), (20 bytes).
+    Removing drvsys.o(i.DrvSYS_EnablePOR), (10 bytes).
+    Removing drvsys.o(i.DrvSYS_EnableTemperatureSensor), (20 bytes).
+    Removing drvsys.o(i.DrvSYS_EnterPowerDown), (56 bytes).
+    Removing drvsys.o(i.DrvSYS_GetBODState), (12 bytes).
+    Removing drvsys.o(i.DrvSYS_GetChipClockSourceStatus), (88 bytes).
+    Removing drvsys.o(i.DrvSYS_GetClockSwitchStatus), (16 bytes).
+    Removing drvsys.o(i.DrvSYS_GetResetSource), (8 bytes).
+    Removing drvsys.o(i.DrvSYS_GetVersion), (8 bytes).
+    Removing drvsys.o(i.DrvSYS_LockProtectedReg), (36 bytes).
+    Removing drvsys.o(i.DrvSYS_ReadProductID), (8 bytes).
+    Removing drvsys.o(i.DrvSYS_ResetCPU), (20 bytes).
+    Removing drvsys.o(i.DrvSYS_ResetChip), (20 bytes).
+    Removing drvsys.o(i.DrvSYS_ResetIP), (110 bytes).
+    Removing drvsys.o(i.DrvSYS_SelectBODVolt), (26 bytes).
+    Removing drvsys.o(i.DrvSYS_SelectIPClockSource), (352 bytes).
+    Removing drvsys.o(i.DrvSYS_SelectPLLSource), (32 bytes).
+    Removing drvsys.o(i.DrvSYS_SelectSysTickSource), (52 bytes).
+    Removing drvsys.o(i.DrvSYS_SetBODFunction), (92 bytes).
+    Removing drvsys.o(i.DrvSYS_SetClockDivider), (136 bytes).
+    Removing drvsys.o(i.DrvSYS_SetFreqDividerOutput), (76 bytes).
+    Removing drvsys.o(i.DrvSYS_SetIPClock), (120 bytes).
+    Removing drvsys.o(i.DrvSYS_SetOscCtrl), (128 bytes).
+    Removing drvsys.o(i.DrvSYS_SetPLLMode), (52 bytes).
+    Removing drvsys.o(i.DrvSYS_SetPowerDownWakeUpInt), (108 bytes).
+    Removing drvsys.o(i.DrvSYS_UnlockProtectedReg), (44 bytes).
+    Removing drvsys.o(i.NVIC_DisableIRQ), (20 bytes).
+    Removing drvsys.o(i.NVIC_EnableIRQ), (20 bytes).
+    Removing drvsys.o(i.NVIC_SetPriority), (120 bytes).
+    Removing drvspi.o(i.DrvSPI_3WireAbort), (32 bytes).
+    Removing drvspi.o(i.DrvSPI_BurstRead), (72 bytes).
+    Removing drvspi.o(i.DrvSPI_BurstTransfer), (112 bytes).
+    Removing drvspi.o(i.DrvSPI_BurstWrite), (72 bytes).
+    Removing drvspi.o(i.DrvSPI_Close), (324 bytes).
+    Removing drvspi.o(i.DrvSPI_Clr3WireStartIntFlag), (32 bytes).
+    Removing drvspi.o(i.DrvSPI_ClrGo), (28 bytes).
+    Removing drvspi.o(i.DrvSPI_ClrIntFlag), (32 bytes).
+    Removing drvspi.o(i.DrvSPI_ClrSS), (48 bytes).
+    Removing drvspi.o(i.DrvSPI_Disable3Wire), (28 bytes).
+    Removing drvspi.o(i.DrvSPI_Disable3WireStartInt), (100 bytes).
+    Removing drvspi.o(i.DrvSPI_DisableAutoSS), (44 bytes).
+    Removing drvspi.o(i.DrvSPI_DisableDivOne), (28 bytes).
+    Removing drvspi.o(i.DrvSPI_DisableInt), (100 bytes).
+    Removing drvspi.o(i.DrvSPI_DumpRxRegister), (48 bytes).
+    Removing drvspi.o(i.DrvSPI_Enable3Wire), (32 bytes).
+    Removing drvspi.o(i.DrvSPI_Enable3WireStartInt), (140 bytes).
+    Removing drvspi.o(i.DrvSPI_EnableAutoSS), (56 bytes).
+    Removing drvspi.o(i.DrvSPI_EnableDivOne), (28 bytes).
+    Removing drvspi.o(i.DrvSPI_EnableInt), (140 bytes).
+    Removing drvspi.o(i.DrvSPI_Get3WireStartIntFlag), (20 bytes).
+    Removing drvspi.o(i.DrvSPI_GetClock1Freq), (36 bytes).
+    Removing drvspi.o(i.DrvSPI_GetClock2Freq), (36 bytes).
+    Removing drvspi.o(i.DrvSPI_GetIntFlag), (20 bytes).
+    Removing drvspi.o(i.DrvSPI_GetLevelTriggerStatus), (28 bytes).
+    Removing drvspi.o(i.DrvSPI_GetVersion), (8 bytes).
+    Removing drvspi.o(i.DrvSPI_IsBusy), (20 bytes).
+    Removing drvspi.o(i.DrvSPI_Open), (972 bytes).
+    Removing drvspi.o(i.DrvSPI_Set2BitTransferMode), (80 bytes).
+    Removing drvspi.o(i.DrvSPI_SetBitLength), (64 bytes).
+    Removing drvspi.o(i.DrvSPI_SetByteReorder), (108 bytes).
+    Removing drvspi.o(i.DrvSPI_SetClockFreq), (212 bytes).
+    Removing drvspi.o(i.DrvSPI_SetEndian), (60 bytes).
+    Removing drvspi.o(i.DrvSPI_SetGo), (28 bytes).
+    Removing drvspi.o(i.DrvSPI_SetPDMA), (112 bytes).
+    Removing drvspi.o(i.DrvSPI_SetSS), (36 bytes).
+    Removing drvspi.o(i.DrvSPI_SetSlaveSelectActiveLevel), (36 bytes).
+    Removing drvspi.o(i.DrvSPI_SetSuspendCycle), (88 bytes).
+    Removing drvspi.o(i.DrvSPI_SetTriggerMode), (36 bytes).
+    Removing drvspi.o(i.DrvSPI_SetTxRegister), (48 bytes).
+    Removing drvspi.o(i.DrvSPI_SetVariableClockFunction), (68 bytes).
+    Removing drvspi.o(i.DrvSPI_SingleRead), (64 bytes).
+    Removing drvspi.o(i.DrvSPI_SingleWrite), (64 bytes).
+    Removing drvspi.o(i.NVIC_DisableIRQ), (20 bytes).
+    Removing drvspi.o(i.NVIC_EnableIRQ), (20 bytes).
+    Removing drvspi.o(i.NVIC_SetPriority), (120 bytes).
+    Removing drvspi.o(.data), (16 bytes).
+    Removing drvtimer.o(i.DrvTIMER_ClearCaptureIntFlag), (68 bytes).
+    Removing drvtimer.o(i.DrvTIMER_ClearIntFlag), (100 bytes).
+    Removing drvtimer.o(i.DrvTIMER_ClearTimerEvent), (212 bytes).
+    Removing drvtimer.o(i.DrvTIMER_Close), (212 bytes).
+    Removing drvtimer.o(i.DrvTIMER_CloseCapture), (60 bytes).
+    Removing drvtimer.o(i.DrvTIMER_Delay), (36 bytes).
+    Removing drvtimer.o(i.DrvTIMER_DisableCapture), (64 bytes).
+    Removing drvtimer.o(i.DrvTIMER_DisableCaptureDebounce), (64 bytes).
+    Removing drvtimer.o(i.DrvTIMER_DisableCaptureInt), (64 bytes).
+    Removing drvtimer.o(i.DrvTIMER_DisableCounterDebounce), (64 bytes).
+    Removing drvtimer.o(i.DrvTIMER_DisableInt), (76 bytes).
+    Removing drvtimer.o(i.DrvTIMER_EnableCapture), (68 bytes).
+    Removing drvtimer.o(i.DrvTIMER_EnableCaptureDebounce), (68 bytes).
+    Removing drvtimer.o(i.DrvTIMER_EnableCaptureInt), (68 bytes).
+    Removing drvtimer.o(i.DrvTIMER_EnableCounterDebounce), (68 bytes).
+    Removing drvtimer.o(i.DrvTIMER_GetCaptureData), (56 bytes).
+    Removing drvtimer.o(i.DrvTIMER_GetCaptureIntFlag), (60 bytes).
+    Removing drvtimer.o(i.DrvTIMER_GetCounters), (56 bytes).
+    Removing drvtimer.o(i.DrvTIMER_GetIntFlag), (72 bytes).
+    Removing drvtimer.o(i.DrvTIMER_GetIntTicks), (68 bytes).
+    Removing drvtimer.o(i.DrvTIMER_GetVersion), (8 bytes).
+    Removing drvtimer.o(i.DrvTIMER_OpenCapture), (96 bytes).
+    Removing drvtimer.o(i.DrvTIMER_OpenCounter), (564 bytes).
+    Removing drvtimer.o(i.DrvTIMER_ResetIntTicks), (84 bytes).
+    Removing drvtimer.o(i.DrvTIMER_SelectCaptureEdge), (76 bytes).
+    Removing drvtimer.o(i.DrvTIMER_SelectCounterDetectPhase), (76 bytes).
+    Removing drvtimer.o(i.DrvTIMER_SelectExternalMode), (76 bytes).
+    Removing drvtimer.o(i.DrvTIMER_StartCounter), (88 bytes).
+    Removing drvtimer.o(i.DrvWDT_Close), (76 bytes).
+    Removing drvtimer.o(i.DrvWDT_InstallISR), (28 bytes).
+    Removing drvtimer.o(i.DrvWDT_Ioctl), (224 bytes).
+    Removing drvtimer.o(i.DrvWDT_Open), (84 bytes).
+    Removing drvtimer.o(i.NVIC_DisableIRQ), (20 bytes).
+
+151 unused section(s) (total 11900 bytes) removed from the image.
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    RESET                                    0x00000000   Section      192  startup_nuc1xx.o(RESET)
+    ../../angel/boardlib.s                   0x00000000   Number         0  boardinit1.o ABSOLUTE
+    ../../angel/boardlib.s                   0x00000000   Number         0  boardinit2.o ABSOLUTE
+    ../../angel/boardlib.s                   0x00000000   Number         0  boardshut.o ABSOLUTE
+    ../../angel/boardlib.s                   0x00000000   Number         0  boardinit3.o ABSOLUTE
+    ../../angel/handlers.s                   0x00000000   Number         0  __scatter_zi.o ABSOLUTE
+    ../../angel/handlers.s                   0x00000000   Number         0  __scatter_copy.o ABSOLUTE
+    ../../angel/kernel.s                     0x00000000   Number         0  rtentry4.o ABSOLUTE
+    ../../angel/kernel.s                     0x00000000   Number         0  rtentry.o ABSOLUTE
+    ../../angel/kernel.s                     0x00000000   Number         0  rtentry2.o ABSOLUTE
+    ../../angel/kernel.s                     0x00000000   Number         0  rtexit2.o ABSOLUTE
+    ../../angel/kernel.s                     0x00000000   Number         0  rtexit.o ABSOLUTE
+    ../../angel/rt.s                         0x00000000   Number         0  rt_div0.o ABSOLUTE
+    ../../angel/rt.s                         0x00000000   Number         0  rt_raise.o ABSOLUTE
+    ../../angel/rt.s                         0x00000000   Number         0  aeabi_idiv0.o ABSOLUTE
+    ../../angel/rt.s                         0x00000000   Number         0  aeabi_idiv0_sigfpe.o ABSOLUTE
+    ../../angel/scatterp.s                   0x00000000   Number         0  __scatter.o ABSOLUTE
+    ../../angel/startup.s                    0x00000000   Number         0  __main.o ABSOLUTE
+    ../../angel/sys.s                        0x00000000   Number         0  use_no_semi.o ABSOLUTE
+    ../../angel/sys.s                        0x00000000   Number         0  sys_stackheap_outer.o ABSOLUTE
+    ../../angel/sys.s                        0x00000000   Number         0  tempstk.o ABSOLUTE
+    ../../angel/sys.s                        0x00000000   Number         0  indicate_semi.o ABSOLUTE
+    ../../angel/sys.s                        0x00000000   Number         0  libspace.o ABSOLUTE
+    ../../angel/sysapp.c                     0x00000000   Number         0  sys_command.o ABSOLUTE
+    ../../angel/sysapp.c                     0x00000000   Number         0  sys_wrch.o ABSOLUTE
+    ../../angel/sysapp.c                     0x00000000   Number         0  sys_exit.o ABSOLUTE
+    ../../armsys.c                           0x00000000   Number         0  argv_veneer.o ABSOLUTE
+    ../../armsys.c                           0x00000000   Number         0  no_argv.o ABSOLUTE
+    ../../armsys.c                           0x00000000   Number         0  _get_argv_nomalloc.o ABSOLUTE
+    ../../cfplib/fpinit.c                    0x00000000   Number         0  fpinit.o ABSOLUTE
+    ../../division.s                         0x00000000   Number         0  aeabi_sdiv_div0.o ABSOLUTE
+    ../../division.s                         0x00000000   Number         0  aeabi_sdiv.o ABSOLUTE
+    ../../heapalloc.c                        0x00000000   Number         0  hrguard.o ABSOLUTE
+    ../../heapaux.c                          0x00000000   Number         0  heapauxi.o ABSOLUTE
+    ../../libinit.s                          0x00000000   Number         0  libinit.o ABSOLUTE
+    ../../libinit.s                          0x00000000   Number         0  libinit2.o ABSOLUTE
+    ../../libinit.s                          0x00000000   Number         0  libshutdown.o ABSOLUTE
+    ../../libinit.s                          0x00000000   Number         0  libshutdown2.o ABSOLUTE
+    ../../memcpset.c                         0x00000000   Number         0  rt_memclr.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  __printf_flags_ss.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  __printf_flags.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  _printf_char.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  __printf_ss_wp.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  __2sprintf.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  _sputc.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  _printf_str.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  __printf_nopercent.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  __printf.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  noretval__2sprintf.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  __printf_ss.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  __printf_flags_ss_wp.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  __printf_wp.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  __printf_flags_wp.o ABSOLUTE
+    ../../printf.c                           0x00000000   Number         0  _printf_char_common.o ABSOLUTE
+    ../../printf_percent.s                   0x00000000   Number         0  _printf_percent.o ABSOLUTE
+    ../../printf_percent.s                   0x00000000   Number         0  _printf_percent_end.o ABSOLUTE
+    ../../printf_percent.s                   0x00000000   Number         0  _printf_s.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_rtred_inner.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_other.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_segv_inner.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_fpe_outer.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_cppl_inner.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_pvfn_inner.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_abrt_inner.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_rtmem_inner.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_general.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  __raise.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_fpe_formal.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_stak_inner.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_rtmem_formal.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_rtmem_outer.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_fpe_inner.o ABSOLUTE
+    ../../signal.c                           0x00000000   Number         0  defsig_exit.o ABSOLUTE
+    ../../signal.s                           0x00000000   Number         0  defsig.o ABSOLUTE
+    ../../stdlib.c                           0x00000000   Number         0  rand.o ABSOLUTE
+    ../../stdlib.c                           0x00000000   Number         0  rand.o ABSOLUTE
+    ../../stdlib.c                           0x00000000   Number         0  exit.o ABSOLUTE
+    ..\..\..\..\CMSIS\CM0\CoreSupport\core_cm0.c 0x00000000   Number         0  core_cm0.o ABSOLUTE
+    ..\..\..\..\CMSIS\CM0\DeviceSupport\Nuvoton\NUC1xx\startup\arm\startup_NUC1xx.s 0x00000000   Number         0  startup_nuc1xx.o ABSOLUTE
+    ..\..\..\..\CMSIS\CM0\DeviceSupport\Nuvoton\NUC1xx\system_NUC1xx.c 0x00000000   Number         0  system_nuc1xx.o ABSOLUTE
+    ..\..\..\Src\Driver\DrvGPIO.c            0x00000000   Number         0  drvgpio.o ABSOLUTE
+    ..\..\..\Src\Driver\DrvSPI.c             0x00000000   Number         0  drvspi.o ABSOLUTE
+    ..\..\..\Src\Driver\DrvSYS.c             0x00000000   Number         0  drvsys.o ABSOLUTE
+    ..\..\..\Src\Driver\DrvTIMER.c           0x00000000   Number         0  drvtimer.o ABSOLUTE
+    ..\..\..\Src\NUC1xx-LB_002\Ascii_Table.C 0x00000000   Number         0  ascii_table.o ABSOLUTE
+    ..\..\..\Src\NUC1xx-LB_002\LCD_Driver.c  0x00000000   Number         0  lcd_driver.o ABSOLUTE
+    ..\..\..\Src\NUC1xx-LB_002\Seven_Segment.c 0x00000000   Number         0  seven_segment.o ABSOLUTE
+    ..\\..\\..\\..\\CMSIS\\CM0\\CoreSupport\\core_cm0.c 0x00000000   Number         0  core_cm0.o ABSOLUTE
+    TicTacToe_main.c                         0x00000000   Number         0  tictactoe_main.o ABSOLUTE
+    !!!main                                  0x000000c0   Section        8  __main.o(!!!main)
+    !!!scatter                               0x000000c8   Section       60  __scatter.o(!!!scatter)
+    !!handler_copy                           0x00000104   Section       26  __scatter_copy.o(!!handler_copy)
+    !!handler_zi                             0x00000120   Section       28  __scatter_zi.o(!!handler_zi)
+    .ARM.Collect$$_printf_percent$$00000000  0x0000013c   Section        2  _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000)
+    .ARM.Collect$$_printf_percent$$00000014  0x0000013e   Section       10  _printf_s.o(.ARM.Collect$$_printf_percent$$00000014)
+    .ARM.Collect$$_printf_percent$$00000017  0x00000148   Section        4  _printf_percent_end.o(.ARM.Collect$$_printf_percent$$00000017)
+    .ARM.Collect$$libinit$$00000000          0x0000014c   Section        6  libinit.o(.ARM.Collect$$libinit$$00000000)
+    .ARM.Collect$$libinit$$00000006          0x00000152   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000006)
+    .ARM.Collect$$libinit$$00000008          0x00000152   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000008)
+    .ARM.Collect$$libinit$$00000009          0x00000152   Section        4  libinit2.o(.ARM.Collect$$libinit$$00000009)
+    .ARM.Collect$$libinit$$0000000A          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000000A)
+    .ARM.Collect$$libinit$$0000000D          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000000D)
+    .ARM.Collect$$libinit$$0000000F          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000000F)
+    .ARM.Collect$$libinit$$00000011          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000011)
+    .ARM.Collect$$libinit$$00000013          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000013)
+    .ARM.Collect$$libinit$$00000015          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000015)
+    .ARM.Collect$$libinit$$00000017          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000017)
+    .ARM.Collect$$libinit$$00000019          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000019)
+    .ARM.Collect$$libinit$$0000001B          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000001B)
+    .ARM.Collect$$libinit$$0000001D          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000001D)
+    .ARM.Collect$$libinit$$0000001F          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000001F)
+    .ARM.Collect$$libinit$$00000021          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000021)
+    .ARM.Collect$$libinit$$00000028          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000028)
+    .ARM.Collect$$libinit$$0000002A          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000002A)
+    .ARM.Collect$$libinit$$0000002C          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000002C)
+    .ARM.Collect$$libinit$$0000002E          0x00000156   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000002E)
+    .ARM.Collect$$libinit$$0000002F          0x00000156   Section        2  libinit2.o(.ARM.Collect$$libinit$$0000002F)
+    .ARM.Collect$$libshutdown$$00000000      0x00000158   Section        2  libshutdown.o(.ARM.Collect$$libshutdown$$00000000)
+    .ARM.Collect$$libshutdown$$00000003      0x0000015a   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000003)
+    .ARM.Collect$$libshutdown$$00000006      0x0000015a   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000006)
+    .ARM.Collect$$libshutdown$$00000009      0x0000015a   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000009)
+    .ARM.Collect$$libshutdown$$0000000B      0x0000015a   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000B)
+    .ARM.Collect$$libshutdown$$0000000E      0x0000015a   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000E)
+    .ARM.Collect$$libshutdown$$0000000F      0x0000015a   Section        2  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000F)
+    .ARM.Collect$$rtentry$$00000000          0x0000015c   Section        0  rtentry.o(.ARM.Collect$$rtentry$$00000000)
+    .ARM.Collect$$rtentry$$00000002          0x0000015c   Section        0  rtentry2.o(.ARM.Collect$$rtentry$$00000002)
+    .ARM.Collect$$rtentry$$00000004          0x0000015c   Section        6  rtentry4.o(.ARM.Collect$$rtentry$$00000004)
+    .ARM.Collect$$rtentry$$00000009          0x00000162   Section        0  rtentry2.o(.ARM.Collect$$rtentry$$00000009)
+    .ARM.Collect$$rtentry$$0000000A          0x00000162   Section        4  rtentry2.o(.ARM.Collect$$rtentry$$0000000A)
+    .ARM.Collect$$rtentry$$0000000C          0x00000166   Section        0  rtentry2.o(.ARM.Collect$$rtentry$$0000000C)
+    .ARM.Collect$$rtentry$$0000000D          0x00000166   Section        8  rtentry2.o(.ARM.Collect$$rtentry$$0000000D)
+    .ARM.Collect$$rtexit$$00000000           0x0000016e   Section        2  rtexit.o(.ARM.Collect$$rtexit$$00000000)
+    .ARM.Collect$$rtexit$$00000002           0x00000170   Section        0  rtexit2.o(.ARM.Collect$$rtexit$$00000002)
+    .ARM.Collect$$rtexit$$00000003           0x00000170   Section        4  rtexit2.o(.ARM.Collect$$rtexit$$00000003)
+    .ARM.Collect$$rtexit$$00000004           0x00000174   Section        6  rtexit2.o(.ARM.Collect$$rtexit$$00000004)
+    .emb_text                                0x0000017c   Section       56  rand.o(.emb_text)
+    .text                                    0x000001b4   Section      100  startup_nuc1xx.o(.text)
+    Default_Handler                          0x000001df   Thumb Code     2  startup_nuc1xx.o(.text)
+    .text                                    0x00000218   Section        0  noretval__2sprintf.o(.text)
+    .text                                    0x00000240   Section        0  __printf.o(.text)
+    .text                                    0x000002ae   Section        0  _printf_str.o(.text)
+    .text                                    0x00000300   Section        0  rand.o(.text)
+    .text                                    0x00000340   Section        0  rt_memclr.o(.text)
+    .text                                    0x00000380   Section      346  aeabi_sdiv.o(.text)
+    .text                                    0x000004da   Section        0  heapauxi.o(.text)
+    .text                                    0x000004e0   Section        0  _printf_char_common.o(.text)
+    _printf_input_char                       0x000004e1   Thumb Code    10  _printf_char_common.o(.text)
+    .text                                    0x00000510   Section        0  _sputc.o(.text)
+    .text                                    0x0000051a   Section        0  _printf_char.o(.text)
+    .text                                    0x00000548   Section       62  sys_stackheap_outer.o(.text)
+    .text                                    0x00000586   Section        0  exit.o(.text)
+    .text                                    0x00000594   Section        8  libspace.o(.text)
+    .text                                    0x0000059c   Section        0  sys_exit.o(.text)
+    .text                                    0x000005a8   Section        2  use_no_semi.o(.text)
+    .text                                    0x000005aa   Section        0  indicate_semi.o(.text)
+    i.BOD_IRQHandler                         0x000005ac   Section        0  drvsys.o(i.BOD_IRQHandler)
+    i.CalTimerInitValue                      0x000005d4   Section        0  drvtimer.o(i.CalTimerInitValue)
+    CalTimerInitValue                        0x000005d5   Thumb Code    70  drvtimer.o(i.CalTimerInitValue)
+    i.DrvGPIO_ClrBit                         0x0000061c   Section        0  drvgpio.o(i.DrvGPIO_ClrBit)
+    i.DrvGPIO_EnableEINT1                    0x00000648   Section        0  drvgpio.o(i.DrvGPIO_EnableEINT1)
+    i.DrvGPIO_GetBit                         0x000006c8   Section        0  drvgpio.o(i.DrvGPIO_GetBit)
+    i.DrvGPIO_InitFunction                   0x000006f0   Section        0  drvgpio.o(i.DrvGPIO_InitFunction)
+    i.DrvGPIO_Open                           0x00000e48   Section        0  drvgpio.o(i.DrvGPIO_Open)
+    i.DrvGPIO_SetBit                         0x00000ec0   Section        0  drvgpio.o(i.DrvGPIO_SetBit)
+    i.DrvSYS_Delay                           0x00000eec   Section        0  drvsys.o(i.DrvSYS_Delay)
+    i.DrvSYS_GetExtClockFreq                 0x00000f18   Section        0  drvsys.o(i.DrvSYS_GetExtClockFreq)
+    i.DrvSYS_GetHCLKFreq                     0x00000f20   Section        0  drvsys.o(i.DrvSYS_GetHCLKFreq)
+    i.DrvSYS_GetPLLClockFreq                 0x00000f8c   Section        0  drvsys.o(i.DrvSYS_GetPLLClockFreq)
+    i.DrvSYS_GetPLLContent                   0x00001004   Section        0  drvsys.o(i.DrvSYS_GetPLLContent)
+    i.DrvSYS_IsProtectedRegLocked            0x000010c4   Section        0  drvsys.o(i.DrvSYS_IsProtectedRegLocked)
+    i.DrvSYS_Open                            0x000010d4   Section        0  drvsys.o(i.DrvSYS_Open)
+    i.DrvSYS_SelectHCLKSource                0x00001180   Section        0  drvsys.o(i.DrvSYS_SelectHCLKSource)
+    i.DrvSYS_SetPLLContent                   0x000011b8   Section        0  drvsys.o(i.DrvSYS_SetPLLContent)
+    i.DrvTIMER_EnableInt                     0x00001204   Section        0  drvtimer.o(i.DrvTIMER_EnableInt)
+    i.DrvTIMER_Init                          0x00001260   Section        0  drvtimer.o(i.DrvTIMER_Init)
+    i.DrvTIMER_Open                          0x00001284   Section        0  drvtimer.o(i.DrvTIMER_Open)
+    i.DrvTIMER_SetTimerEvent                 0x00001570   Section        0  drvtimer.o(i.DrvTIMER_SetTimerEvent)
+    i.DrvTIMER_Start                         0x00001764   Section        0  drvtimer.o(i.DrvTIMER_Start)
+    i.EINT0_IRQHandler                       0x000017a8   Section        0  drvgpio.o(i.EINT0_IRQHandler)
+    i.EINT1Callback                          0x000017cc   Section        0  tictactoe_main.o(i.EINT1Callback)
+    i.EINT1_IRQHandler                       0x000017d8   Section        0  drvgpio.o(i.EINT1_IRQHandler)
+    i.GPAB_IRQHandler                        0x000017fc   Section        0  drvgpio.o(i.GPAB_IRQHandler)
+    i.GPCDE_IRQHandler                       0x00001838   Section        0  drvgpio.o(i.GPCDE_IRQHandler)
+    i.GetTimerClock                          0x00001878   Section        0  drvtimer.o(i.GetTimerClock)
+    GetTimerClock                            0x00001879   Thumb Code    90  drvtimer.o(i.GetTimerClock)
+    i.Init_MenuButton                        0x000018e0   Section        0  tictactoe_main.o(i.Init_MenuButton)
+    Init_MenuButton                          0x000018e1   Thumb Code    24  tictactoe_main.o(i.Init_MenuButton)
+    i.Init_Timer0                            0x000018fc   Section        0  tictactoe_main.o(i.Init_Timer0)
+    Init_Timer0                              0x000018fd   Thumb Code    44  tictactoe_main.o(i.Init_Timer0)
+    i.Initial_pannel                         0x0000192c   Section        0  lcd_driver.o(i.Initial_pannel)
+    i.NVIC_EnableIRQ                         0x00001b44   Section        0  drvgpio.o(i.NVIC_EnableIRQ)
+    NVIC_EnableIRQ                           0x00001b45   Thumb Code    14  drvgpio.o(i.NVIC_EnableIRQ)
+    i.NVIC_EnableIRQ                         0x00001b58   Section        0  drvtimer.o(i.NVIC_EnableIRQ)
+    NVIC_EnableIRQ                           0x00001b59   Thumb Code    14  drvtimer.o(i.NVIC_EnableIRQ)
+    i.NVIC_SetPriority                       0x00001b6c   Section        0  drvgpio.o(i.NVIC_SetPriority)
+    NVIC_SetPriority                         0x00001b6d   Thumb Code   110  drvgpio.o(i.NVIC_SetPriority)
+    i.NVIC_SetPriority                       0x00001be4   Section        0  drvtimer.o(i.NVIC_SetPriority)
+    NVIC_SetPriority                         0x00001be5   Thumb Code   110  drvtimer.o(i.NVIC_SetPriority)
+    i.OpenKeyPad                             0x00001c5c   Section        0  tictactoe_main.o(i.OpenKeyPad)
+    OpenKeyPad                               0x00001c5d   Thumb Code    26  tictactoe_main.o(i.OpenKeyPad)
+    i.PWRWU_IRQHandler                       0x00001c78   Section        0  drvsys.o(i.PWRWU_IRQHandler)
+    i.SPI0_IRQHandler                        0x00001ca0   Section        0  drvspi.o(i.SPI0_IRQHandler)
+    i.SPI1_IRQHandler                        0x00001d04   Section        0  drvspi.o(i.SPI1_IRQHandler)
+    i.SPI2_IRQHandler                        0x00001d68   Section        0  drvspi.o(i.SPI2_IRQHandler)
+    i.SPI3_IRQHandler                        0x00001dcc   Section        0  drvspi.o(i.SPI3_IRQHandler)
+    i.ScanKey                                0x00001e30   Section        0  tictactoe_main.o(i.ScanKey)
+    ScanKey                                  0x00001e31   Thumb Code   120  tictactoe_main.o(i.ScanKey)
+    i.SetPACA                                0x00001eac   Section        0  lcd_driver.o(i.SetPACA)
+    i.SystemCoreClockUpdate                  0x00001fa0   Section        0  system_nuc1xx.o(i.SystemCoreClockUpdate)
+    i.SystemInit                             0x00002040   Section        0  system_nuc1xx.o(i.SystemInit)
+    i.TMR0_IRQHandler                        0x00002044   Section        0  drvtimer.o(i.TMR0_IRQHandler)
+    i.TMR1_IRQHandler                        0x000020e0   Section        0  drvtimer.o(i.TMR1_IRQHandler)
+    i.TMR2_IRQHandler                        0x0000217c   Section        0  drvtimer.o(i.TMR2_IRQHandler)
+    i.TMR3_IRQHandler                        0x00002218   Section        0  drvtimer.o(i.TMR3_IRQHandler)
+    i.Timer0_Tick                            0x000022b4   Section        0  tictactoe_main.o(i.Timer0_Tick)
+    Timer0_Tick                              0x000022b5   Thumb Code    92  tictactoe_main.o(i.Timer0_Tick)
+    i.WDT_IRQHandler                         0x00002324   Section        0  drvtimer.o(i.WDT_IRQHandler)
+    i.WriteData                              0x00002358   Section        0  lcd_driver.o(i.WriteData)
+    i.__ARM_common_switch8                   0x000023b0   Section        0  drvgpio.o(i.__ARM_common_switch8)
+    i.board_full                             0x000023cc   Section        0  tictactoe_main.o(i.board_full)
+    board_full                               0x000023cd   Thumb Code    24  tictactoe_main.o(i.board_full)
+    i.buzzer_init                            0x000023e8   Section        0  tictactoe_main.o(i.buzzer_init)
+    buzzer_init                              0x000023e9   Thumb Code    22  tictactoe_main.o(i.buzzer_init)
+    i.close_seven_segment                    0x000023fe   Section        0  seven_segment.o(i.close_seven_segment)
+    i.delay_us                               0x00002424   Section        0  tictactoe_main.o(i.delay_us)
+    delay_us                                 0x00002425   Thumb Code    34  tictactoe_main.o(i.delay_us)
+    i.draw_big_o                             0x0000244c   Section        0  tictactoe_main.o(i.draw_big_o)
+    draw_big_o                               0x0000244d   Thumb Code   138  tictactoe_main.o(i.draw_big_o)
+    i.draw_big_x                             0x000024d6   Section        0  tictactoe_main.o(i.draw_big_x)
+    draw_big_x                               0x000024d7   Thumb Code    64  tictactoe_main.o(i.draw_big_x)
+    i.draw_board_gui                         0x00002518   Section        0  tictactoe_main.o(i.draw_board_gui)
+    draw_board_gui                           0x00002519   Thumb Code   310  tictactoe_main.o(i.draw_board_gui)
+    i.draw_main_menu                         0x00002698   Section        0  tictactoe_main.o(i.draw_main_menu)
+    draw_main_menu                           0x00002699   Thumb Code   100  tictactoe_main.o(i.draw_main_menu)
+    i.draw_timer_text                        0x0000275c   Section        0  tictactoe_main.o(i.draw_timer_text)
+    draw_timer_text                          0x0000275d   Thumb Code    84  tictactoe_main.o(i.draw_timer_text)
+    i.draw_win_line                          0x000027b0   Section        0  tictactoe_main.o(i.draw_win_line)
+    draw_win_line                            0x000027b1   Thumb Code   146  tictactoe_main.o(i.draw_win_line)
+    i.enter_cheat_input_mode                 0x00002844   Section        0  tictactoe_main.o(i.enter_cheat_input_mode)
+    enter_cheat_input_mode                   0x00002845   Thumb Code   156  tictactoe_main.o(i.enter_cheat_input_mode)
+    i.execute_cheat_win                      0x00002908   Section        0  tictactoe_main.o(i.execute_cheat_win)
+    execute_cheat_win                        0x00002909   Thumb Code   142  tictactoe_main.o(i.execute_cheat_win)
+    i.fb_clear                               0x000029a0   Section        0  tictactoe_main.o(i.fb_clear)
+    fb_clear                                 0x000029a1   Thumb Code    14  tictactoe_main.o(i.fb_clear)
+    i.fb_clear_rect                          0x000029b4   Section        0  tictactoe_main.o(i.fb_clear_rect)
+    fb_clear_rect                            0x000029b5   Thumb Code    50  tictactoe_main.o(i.fb_clear_rect)
+    i.fb_draw_char                           0x000029e8   Section        0  tictactoe_main.o(i.fb_draw_char)
+    fb_draw_char                             0x000029e9   Thumb Code    90  tictactoe_main.o(i.fb_draw_char)
+    i.fb_draw_line                           0x00002a48   Section        0  tictactoe_main.o(i.fb_draw_line)
+    fb_draw_line                             0x00002a49   Thumb Code   150  tictactoe_main.o(i.fb_draw_line)
+    i.fb_draw_string                         0x00002ade   Section        0  tictactoe_main.o(i.fb_draw_string)
+    fb_draw_string                           0x00002adf   Thumb Code    32  tictactoe_main.o(i.fb_draw_string)
+    i.fb_draw_thick_line                     0x00002afe   Section        0  tictactoe_main.o(i.fb_draw_thick_line)
+    fb_draw_thick_line                       0x00002aff   Thumb Code   120  tictactoe_main.o(i.fb_draw_thick_line)
+    i.fb_set_pixel                           0x00002b78   Section        0  tictactoe_main.o(i.fb_set_pixel)
+    fb_set_pixel                             0x00002b79   Thumb Code    92  tictactoe_main.o(i.fb_set_pixel)
+    i.fb_update                              0x00002bd8   Section        0  tictactoe_main.o(i.fb_update)
+    fb_update                                0x00002bd9   Thumb Code    44  tictactoe_main.o(i.fb_update)
+    i.find_winning_move                      0x00002c08   Section        0  tictactoe_main.o(i.find_winning_move)
+    find_winning_move                        0x00002c09   Thumb Code    60  tictactoe_main.o(i.find_winning_move)
+    i.get_cell_center                        0x00002c48   Section        0  tictactoe_main.o(i.get_cell_center)
+    get_cell_center                          0x00002c49   Thumb Code    46  tictactoe_main.o(i.get_cell_center)
+    i.get_key                                0x00002c78   Section        0  tictactoe_main.o(i.get_key)
+    get_key                                  0x00002c79   Thumb Code    50  tictactoe_main.o(i.get_key)
+    i.get_key_timed                          0x00002cb4   Section        0  tictactoe_main.o(i.get_key_timed)
+    get_key_timed                            0x00002cb5   Thumb Code   100  tictactoe_main.o(i.get_key_timed)
+    i.get_winning_line                       0x00002d24   Section        0  tictactoe_main.o(i.get_winning_line)
+    get_winning_line                         0x00002d25   Thumb Code    74  tictactoe_main.o(i.get_winning_line)
+    i.human_turn                             0x00002d78   Section        0  tictactoe_main.o(i.human_turn)
+    human_turn                               0x00002d79   Thumb Code   200  tictactoe_main.o(i.human_turn)
+    i.level_label                            0x00002e64   Section        0  tictactoe_main.o(i.level_label)
+    level_label                              0x00002e65   Thumb Code    28  tictactoe_main.o(i.level_label)
+    i.main                                   0x00002ea8   Section        0  tictactoe_main.o(i.main)
+    i.minimax                                0x00002f88   Section        0  tictactoe_main.o(i.minimax)
+    minimax                                  0x00002f89   Thumb Code   196  tictactoe_main.o(i.minimax)
+    i.play_round                             0x00003054   Section        0  tictactoe_main.o(i.play_round)
+    play_round                               0x00003055   Thumb Code   514  tictactoe_main.o(i.play_round)
+    i.play_tone                              0x000032e0   Section        0  tictactoe_main.o(i.play_tone)
+    play_tone                                0x000032e1   Thumb Code   116  tictactoe_main.o(i.play_tone)
+    i.random_empty                           0x0000335c   Section        0  tictactoe_main.o(i.random_empty)
+    random_empty                             0x0000335d   Thumb Code    72  tictactoe_main.o(i.random_empty)
+    i.read_key_once                          0x000033a8   Section        0  tictactoe_main.o(i.read_key_once)
+    read_key_once                            0x000033a9   Thumb Code    60  tictactoe_main.o(i.read_key_once)
+    i.read_key_with_longpress_5              0x000033e8   Section        0  tictactoe_main.o(i.read_key_with_longpress_5)
+    read_key_with_longpress_5                0x000033e9   Thumb Code   136  tictactoe_main.o(i.read_key_with_longpress_5)
+    i.reset_scores                           0x0000347c   Section        0  tictactoe_main.o(i.reset_scores)
+    reset_scores                             0x0000347d   Thumb Code    26  tictactoe_main.o(i.reset_scores)
+    i.rgb_set                                0x000034a4   Section        0  tictactoe_main.o(i.rgb_set)
+    rgb_set                                  0x000034a5   Thumb Code    70  tictactoe_main.o(i.rgb_set)
+    i.robot_move                             0x000034ec   Section        0  tictactoe_main.o(i.robot_move)
+    robot_move                               0x000034ed   Thumb Code    36  tictactoe_main.o(i.robot_move)
+    i.robot_move_easy                        0x00003514   Section        0  tictactoe_main.o(i.robot_move_easy)
+    robot_move_easy                          0x00003515   Thumb Code    26  tictactoe_main.o(i.robot_move_easy)
+    i.robot_move_hard                        0x00003534   Section        0  tictactoe_main.o(i.robot_move_hard)
+    robot_move_hard                          0x00003535   Thumb Code   112  tictactoe_main.o(i.robot_move_hard)
+    i.robot_move_normal                      0x000035ac   Section        0  tictactoe_main.o(i.robot_move_normal)
+    robot_move_normal                        0x000035ad   Thumb Code    86  tictactoe_main.o(i.robot_move_normal)
+    i.show_level_menu                        0x00003610   Section        0  tictactoe_main.o(i.show_level_menu)
+    show_level_menu                          0x00003611   Thumb Code   110  tictactoe_main.o(i.show_level_menu)
+    i.show_menu                              0x000036b4   Section        0  tictactoe_main.o(i.show_menu)
+    show_menu                                0x000036b5   Thumb Code   186  tictactoe_main.o(i.show_menu)
+    i.show_seven_segment                     0x00003788   Section        0  seven_segment.o(i.show_seven_segment)
+    i.show_status                            0x000037c8   Section        0  tictactoe_main.o(i.show_status)
+    show_status                              0x000037c9   Thumb Code    32  tictactoe_main.o(i.show_status)
+    i.start_turn_timer                       0x000037e8   Section        0  tictactoe_main.o(i.start_turn_timer)
+    start_turn_timer                         0x000037e9   Thumb Code    24  tictactoe_main.o(i.start_turn_timer)
+    i.stop_turn_timer                        0x0000380c   Section        0  tictactoe_main.o(i.stop_turn_timer)
+    stop_turn_timer                          0x0000380d   Thumb Code     8  tictactoe_main.o(i.stop_turn_timer)
+    i.update_score                           0x00003818   Section        0  tictactoe_main.o(i.update_score)
+    update_score                             0x00003819   Thumb Code    64  tictactoe_main.o(i.update_score)
+    i.update_streak_leds                     0x00003864   Section        0  tictactoe_main.o(i.update_streak_leds)
+    update_streak_leds                       0x00003865   Thumb Code    46  tictactoe_main.o(i.update_streak_leds)
+    i.win_celebration                        0x00003898   Section        0  tictactoe_main.o(i.win_celebration)
+    win_celebration                          0x00003899   Thumb Code    62  tictactoe_main.o(i.win_celebration)
+    .constdata                               0x000038e0   Section      636  tictactoe_main.o(.constdata)
+    LINES                                    0x000038e0   Data          24  tictactoe_main.o(.constdata)
+    FONT5x7                                  0x000038f8   Data         470  tictactoe_main.o(.constdata)
+    SEARCH_ORDER                             0x00003ace   Data           9  tictactoe_main.o(.constdata)
+    corners                                  0x00003ad7   Data           4  tictactoe_main.o(.constdata)
+    all                                      0x00003adb   Data           9  tictactoe_main.o(.constdata)
+    all                                      0x00003ae4   Data           9  tictactoe_main.o(.constdata)
+    seq                                      0x00003aed   Data           6  tictactoe_main.o(.constdata)
+    melody                                   0x00003af4   Data         104  tictactoe_main.o(.constdata)
+    .constdata                               0x00003b5c   Section       16  drvsys.o(.constdata)
+    .constdata                               0x00003b6c   Section       16  drvtimer.o(.constdata)
+    .data                                    0x20000000   Section       28  system_nuc1xx.o(.data)
+    .data                                    0x2000001c   Section       25  tictactoe_main.o(.data)
+    gameMode                                 0x2000001c   Data           1  tictactoe_main.o(.data)
+    robotScore                               0x2000001d   Data           1  tictactoe_main.o(.data)
+    userScore                                0x2000001e   Data           1  tictactoe_main.o(.data)
+    winStreak                                0x2000001f   Data           1  tictactoe_main.o(.data)
+    segDigit                                 0x20000020   Data           4  tictactoe_main.o(.data)
+    segIdx                                   0x20000024   Data           1  tictactoe_main.o(.data)
+    seedCnt                                  0x20000028   Data           4  tictactoe_main.o(.data)
+    cheatActive                              0x2000002c   Data           1  tictactoe_main.o(.data)
+    aiLevel                                  0x2000002d   Data           1  tictactoe_main.o(.data)
+    soundEnabled                             0x2000002e   Data           1  tictactoe_main.o(.data)
+    tickCount                                0x20000030   Data           2  tictactoe_main.o(.data)
+    timeLeft                                 0x20000032   Data           1  tictactoe_main.o(.data)
+    timerRunning                             0x20000033   Data           1  tictactoe_main.o(.data)
+    menuRequest                              0x20000034   Data           1  tictactoe_main.o(.data)
+    .data                                    0x20000038   Section       16  lcd_driver.o(.data)
+    .data                                    0x20000048   Section       10  seven_segment.o(.data)
+    .data                                    0x20000054   Section       16  drvgpio.o(.data)
+    _pfGPABCallback                          0x20000054   Data           4  drvgpio.o(.data)
+    _pfGPCDECallback                         0x20000058   Data           4  drvgpio.o(.data)
+    _pfEINT0Callback                         0x2000005c   Data           4  drvgpio.o(.data)
+    _pfEINT1Callback                         0x20000060   Data           4  drvgpio.o(.data)
+    .data                                    0x20000064   Section        8  drvsys.o(.data)
+    BOD_callbackFn                           0x20000064   Data           4  drvsys.o(.data)
+    PWRWU_callbackFn                         0x20000068   Data           4  drvsys.o(.data)
+    .data                                    0x2000006c   Section      104  drvtimer.o(.data)
+    uTimer0Tick                              0x2000009c   Data           4  drvtimer.o(.data)
+    uTimer1Tick                              0x200000a0   Data           4  drvtimer.o(.data)
+    uTimer2Tick                              0x200000a4   Data           4  drvtimer.o(.data)
+    uTimer3Tick                              0x200000a8   Data           4  drvtimer.o(.data)
+    uTime0EventCount                         0x200000ac   Data           4  drvtimer.o(.data)
+    uTime1EventCount                         0x200000b0   Data           4  drvtimer.o(.data)
+    uTime2EventCount                         0x200000b4   Data           4  drvtimer.o(.data)
+    uTime3EventCount                         0x200000b8   Data           4  drvtimer.o(.data)
+    _sys_uTimer0TickPerSecond                0x200000c0   Data           4  drvtimer.o(.data)
+    _sys_uTimer1TickPerSecond                0x200000c4   Data           4  drvtimer.o(.data)
+    _sys_uTimer2TickPerSecond                0x200000c8   Data           4  drvtimer.o(.data)
+    _sys_uTimer3TickPerSecond                0x200000cc   Data           4  drvtimer.o(.data)
+    fnCallBack_WDT                           0x200000d0   Data           4  drvtimer.o(.data)
+    .bss                                     0x200000d4   Section     1033  tictactoe_main.o(.bss)
+    board                                    0x200000d4   Data           9  tictactoe_main.o(.bss)
+    fb                                       0x200000dd   Data        1024  tictactoe_main.o(.bss)
+    .bss                                     0x200004e0   Section       80  drvspi.o(.bss)
+    g_sSpiHandler                            0x200004e0   Data          80  drvspi.o(.bss)
+    .bss                                     0x20000530   Section       80  drvtimer.o(.bss)
+    tTime0Event                              0x20000530   Data          20  drvtimer.o(.bss)
+    tTime1Event                              0x20000544   Data          20  drvtimer.o(.bss)
+    tTime2Event                              0x20000558   Data          20  drvtimer.o(.bss)
+    tTime3Event                              0x2000056c   Data          20  drvtimer.o(.bss)
+    .bss                                     0x20000580   Section      228  rand.o(.bss)
+    .bss                                     0x20000664   Section       96  libspace.o(.bss)
+    HEAP                                     0x200006c8   Section        0  startup_nuc1xx.o(HEAP)
+    STACK                                    0x200006c8   Section     1024  startup_nuc1xx.o(STACK)
+    Heap_Mem                                 0x200006c8   Data           0  startup_nuc1xx.o(HEAP)
+    Stack_Mem                                0x200006c8   Data        1024  startup_nuc1xx.o(STACK)
+    __initial_sp                             0x20000ac8   Data           0  startup_nuc1xx.o(STACK)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv3M$S$PE$A:L22$X:L11$S22$IEEE1$IW$USESV6$~STKCKD$USESV7$~SHL$OSPACE$ROPI$EBA8$UX$STANDARDLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __ARM_use_no_argv                        0x00000000   Number         0  tictactoe_main.o ABSOLUTE
+    __Vectors                                0x00000000   Data           4  startup_nuc1xx.o(RESET)
+    __ARM_exceptions_init                     - Undefined Weak Reference
+    __alloca_initialize                       - Undefined Weak Reference
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    __rt_locale                               - Undefined Weak Reference
+    __sigvec_lookup                           - Undefined Weak Reference
+    _atexit_init                              - Undefined Weak Reference
+    _call_atexit_fns                          - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _fp_trap_init                             - Undefined Weak Reference
+    _fp_trap_shutdown                         - Undefined Weak Reference
+    _get_lc_collate                           - Undefined Weak Reference
+    _get_lc_ctype                             - Undefined Weak Reference
+    _get_lc_monetary                          - Undefined Weak Reference
+    _get_lc_numeric                           - Undefined Weak Reference
+    _get_lc_time                              - Undefined Weak Reference
+    _getenv_init                              - Undefined Weak Reference
+    _handle_redirection                       - Undefined Weak Reference
+    _init_alloc                               - Undefined Weak Reference
+    _init_user_alloc                          - Undefined Weak Reference
+    _initio                                   - Undefined Weak Reference
+    _printf_mbtowc                            - Undefined Weak Reference
+    _printf_post_padding                      - Undefined Weak Reference
+    _printf_pre_padding                       - Undefined Weak Reference
+    _signal_finish                            - Undefined Weak Reference
+    _signal_init                              - Undefined Weak Reference
+    _terminate_alloc                          - Undefined Weak Reference
+    _terminate_user_alloc                     - Undefined Weak Reference
+    _terminateio                              - Undefined Weak Reference
+    __main                                   0x000000c1   Thumb Code     8  __main.o(!!!main)
+    __scatterload                            0x000000c9   Thumb Code     0  __scatter.o(!!!scatter)
+    __scatterload_rt2                        0x000000c9   Thumb Code    52  __scatter.o(!!!scatter)
+    __scatterload_rt2_thumb_only             0x000000c9   Thumb Code     0  __scatter.o(!!!scatter)
+    __scatterload_null                       0x000000d9   Thumb Code     0  __scatter.o(!!!scatter)
+    __scatterload_copy                       0x00000105   Thumb Code    26  __scatter_copy.o(!!handler_copy)
+    __scatterload_zeroinit                   0x00000121   Thumb Code    28  __scatter_zi.o(!!handler_zi)
+    _printf_percent                          0x0000013d   Thumb Code     0  _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000)
+    _printf_s                                0x0000013f   Thumb Code     0  _printf_s.o(.ARM.Collect$$_printf_percent$$00000014)
+    _printf_percent_end                      0x00000149   Thumb Code     0  _printf_percent_end.o(.ARM.Collect$$_printf_percent$$00000017)
+    __rt_lib_init                            0x0000014d   Thumb Code     0  libinit.o(.ARM.Collect$$libinit$$00000000)
+    __rt_lib_init_heap_1                     0x00000153   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000006)
+    __rt_lib_init_rand_2                     0x00000153   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000009)
+    __rt_lib_init_user_alloc_1               0x00000153   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000008)
+    __rt_lib_init_alloca_1                   0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000002A)
+    __rt_lib_init_argv_1                     0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000028)
+    __rt_lib_init_atexit_1                   0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000017)
+    __rt_lib_init_clock_1                    0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000001D)
+    __rt_lib_init_cpp_1                      0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000002E)
+    __rt_lib_init_exceptions_1               0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000002C)
+    __rt_lib_init_fp_trap_1                  0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000001B)
+    __rt_lib_init_getenv_1                   0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000001F)
+    __rt_lib_init_lc_collate_1               0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000000D)
+    __rt_lib_init_lc_ctype_1                 0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000000F)
+    __rt_lib_init_lc_monetary_1              0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000011)
+    __rt_lib_init_lc_numeric_1               0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000013)
+    __rt_lib_init_lc_time_1                  0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000015)
+    __rt_lib_init_rand_1                     0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000000A)
+    __rt_lib_init_return                     0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000002F)
+    __rt_lib_init_signal_1                   0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000019)
+    __rt_lib_init_stdio_1                    0x00000157   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000021)
+    __rt_lib_shutdown                        0x00000159   Thumb Code     0  libshutdown.o(.ARM.Collect$$libshutdown$$00000000)
+    __rt_lib_shutdown_fp_trap_1              0x0000015b   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000006)
+    __rt_lib_shutdown_heap_1                 0x0000015b   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000E)
+    __rt_lib_shutdown_return                 0x0000015b   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000F)
+    __rt_lib_shutdown_signal_1               0x0000015b   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000009)
+    __rt_lib_shutdown_stdio_1                0x0000015b   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000003)
+    __rt_lib_shutdown_user_alloc_1           0x0000015b   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000B)
+    __rt_entry                               0x0000015d   Thumb Code     0  rtentry.o(.ARM.Collect$$rtentry$$00000000)
+    __rt_entry_presh_1                       0x0000015d   Thumb Code     0  rtentry2.o(.ARM.Collect$$rtentry$$00000002)
+    __rt_entry_sh                            0x0000015d   Thumb Code     0  rtentry4.o(.ARM.Collect$$rtentry$$00000004)
+    __rt_entry_li                            0x00000163   Thumb Code     0  rtentry2.o(.ARM.Collect$$rtentry$$0000000A)
+    __rt_entry_postsh_1                      0x00000163   Thumb Code     0  rtentry2.o(.ARM.Collect$$rtentry$$00000009)
+    __rt_entry_main                          0x00000167   Thumb Code     0  rtentry2.o(.ARM.Collect$$rtentry$$0000000D)
+    __rt_entry_postli_1                      0x00000167   Thumb Code     0  rtentry2.o(.ARM.Collect$$rtentry$$0000000C)
+    __rt_exit                                0x0000016f   Thumb Code     0  rtexit.o(.ARM.Collect$$rtexit$$00000000)
+    __rt_exit_ls                             0x00000171   Thumb Code     0  rtexit2.o(.ARM.Collect$$rtexit$$00000003)
+    __rt_exit_prels_1                        0x00000171   Thumb Code     0  rtexit2.o(.ARM.Collect$$rtexit$$00000002)
+    __rt_exit_exit                           0x00000175   Thumb Code     0  rtexit2.o(.ARM.Collect$$rtexit$$00000004)
+    rand                                     0x0000017d   Thumb Code    52  rand.o(.emb_text)
+    Reset_Handler                            0x000001b5   Thumb Code    32  startup_nuc1xx.o(.text)
+    NMI_Handler                              0x000001d5   Thumb Code     2  startup_nuc1xx.o(.text)
+    HardFault_Handler                        0x000001d7   Thumb Code     2  startup_nuc1xx.o(.text)
+    SVC_Handler                              0x000001d9   Thumb Code     2  startup_nuc1xx.o(.text)
+    PendSV_Handler                           0x000001db   Thumb Code     2  startup_nuc1xx.o(.text)
+    SysTick_Handler                          0x000001dd   Thumb Code     2  startup_nuc1xx.o(.text)
+    ACMP_IRQHandler                          0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    ADC_IRQHandler                           0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    CAN0_IRQHandler                          0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    I2C0_IRQHandler                          0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    I2C1_IRQHandler                          0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    I2S_IRQHandler                           0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    PDMA_IRQHandler                          0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    PS2_IRQHandler                           0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    PWMA_IRQHandler                          0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    PWMB_IRQHandler                          0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    RTC_IRQHandler                           0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    UART02_IRQHandler                        0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    UART1_IRQHandler                         0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    USBD_IRQHandler                          0x000001df   Thumb Code     0  startup_nuc1xx.o(.text)
+    __user_initial_stackheap                 0x000001e1   Thumb Code     0  startup_nuc1xx.o(.text)
+    __2sprintf                               0x00000219   Thumb Code    36  noretval__2sprintf.o(.text)
+    __printf                                 0x00000241   Thumb Code   110  __printf.o(.text)
+    _printf_str                              0x000002af   Thumb Code    82  _printf_str.o(.text)
+    srand                                    0x00000301   Thumb Code    46  rand.o(.text)
+    _rand_init                               0x0000032f   Thumb Code     4  rand.o(.text)
+    _memset_w                                0x00000341   Thumb Code    26  rt_memclr.o(.text)
+    _memset                                  0x0000035b   Thumb Code    30  rt_memclr.o(.text)
+    __aeabi_memclr                           0x00000379   Thumb Code     4  rt_memclr.o(.text)
+    __rt_memclr                              0x00000379   Thumb Code     0  rt_memclr.o(.text)
+    __aeabi_memclr4                          0x0000037d   Thumb Code     0  rt_memclr.o(.text)
+    __aeabi_memclr8                          0x0000037d   Thumb Code     0  rt_memclr.o(.text)
+    __rt_memclr_w                            0x0000037d   Thumb Code     4  rt_memclr.o(.text)
+    __aeabi_uidiv                            0x00000381   Thumb Code     0  aeabi_sdiv.o(.text)
+    __aeabi_uidivmod                         0x00000381   Thumb Code    20  aeabi_sdiv.o(.text)
+    __aeabi_idiv                             0x00000395   Thumb Code     0  aeabi_sdiv.o(.text)
+    __aeabi_idivmod                          0x00000395   Thumb Code   326  aeabi_sdiv.o(.text)
+    __use_two_region_memory                  0x000004db   Thumb Code     2  heapauxi.o(.text)
+    __rt_heap_escrow$2region                 0x000004dd   Thumb Code     2  heapauxi.o(.text)
+    __rt_heap_expand$2region                 0x000004df   Thumb Code     2  heapauxi.o(.text)
+    _printf_char_common                      0x000004eb   Thumb Code    32  _printf_char_common.o(.text)
+    _sputc                                   0x00000511   Thumb Code    10  _sputc.o(.text)
+    _printf_cs_common                        0x0000051b   Thumb Code    22  _printf_char.o(.text)
+    _printf_char                             0x00000531   Thumb Code    16  _printf_char.o(.text)
+    _printf_string                           0x00000541   Thumb Code     8  _printf_char.o(.text)
+    __user_setup_stackheap                   0x00000549   Thumb Code    62  sys_stackheap_outer.o(.text)
+    exit                                     0x00000587   Thumb Code    12  exit.o(.text)
+    __user_libspace                          0x00000595   Thumb Code     8  libspace.o(.text)
+    __user_perproc_libspace                  0x00000595   Thumb Code     0  libspace.o(.text)
+    __user_perthread_libspace                0x00000595   Thumb Code     0  libspace.o(.text)
+    _sys_exit                                0x0000059d   Thumb Code     8  sys_exit.o(.text)
+    __I$use$semihosting                      0x000005a9   Thumb Code     0  use_no_semi.o(.text)
+    __use_no_semihosting_swi                 0x000005a9   Thumb Code     2  use_no_semi.o(.text)
+    __semihosting_library_function           0x000005ab   Thumb Code     0  indicate_semi.o(.text)
+    BOD_IRQHandler                           0x000005ad   Thumb Code    36  drvsys.o(i.BOD_IRQHandler)
+    DrvGPIO_ClrBit                           0x0000061d   Thumb Code    36  drvgpio.o(i.DrvGPIO_ClrBit)
+    DrvGPIO_EnableEINT1                      0x00000649   Thumb Code   114  drvgpio.o(i.DrvGPIO_EnableEINT1)
+    DrvGPIO_GetBit                           0x000006c9   Thumb Code    32  drvgpio.o(i.DrvGPIO_GetBit)
+    DrvGPIO_InitFunction                     0x000006f1   Thumb Code  1864  drvgpio.o(i.DrvGPIO_InitFunction)
+    DrvGPIO_Open                             0x00000e49   Thumb Code   110  drvgpio.o(i.DrvGPIO_Open)
+    DrvGPIO_SetBit                           0x00000ec1   Thumb Code    36  drvgpio.o(i.DrvGPIO_SetBit)
+    DrvSYS_Delay                             0x00000eed   Thumb Code    34  drvsys.o(i.DrvSYS_Delay)
+    DrvSYS_GetExtClockFreq                   0x00000f19   Thumb Code     4  drvsys.o(i.DrvSYS_GetExtClockFreq)
+    DrvSYS_GetHCLKFreq                       0x00000f21   Thumb Code    92  drvsys.o(i.DrvSYS_GetHCLKFreq)
+    DrvSYS_GetPLLClockFreq                   0x00000f8d   Thumb Code   104  drvsys.o(i.DrvSYS_GetPLLClockFreq)
+    DrvSYS_GetPLLContent                     0x00001005   Thumb Code   164  drvsys.o(i.DrvSYS_GetPLLContent)
+    DrvSYS_IsProtectedRegLocked              0x000010c5   Thumb Code    10  drvsys.o(i.DrvSYS_IsProtectedRegLocked)
+    DrvSYS_Open                              0x000010d5   Thumb Code   156  drvsys.o(i.DrvSYS_Open)
+    DrvSYS_SelectHCLKSource                  0x00001181   Thumb Code    46  drvsys.o(i.DrvSYS_SelectHCLKSource)
+    DrvSYS_SetPLLContent                     0x000011b9   Thumb Code    72  drvsys.o(i.DrvSYS_SetPLLContent)
+    DrvTIMER_EnableInt                       0x00001205   Thumb Code    78  drvtimer.o(i.DrvTIMER_EnableInt)
+    DrvTIMER_Init                            0x00001261   Thumb Code    20  drvtimer.o(i.DrvTIMER_Init)
+    DrvTIMER_Open                            0x00001285   Thumb Code   652  drvtimer.o(i.DrvTIMER_Open)
+    DrvTIMER_SetTimerEvent                   0x00001571   Thumb Code   448  drvtimer.o(i.DrvTIMER_SetTimerEvent)
+    DrvTIMER_Start                           0x00001765   Thumb Code    54  drvtimer.o(i.DrvTIMER_Start)
+    EINT0_IRQHandler                         0x000017a9   Thumb Code    26  drvgpio.o(i.EINT0_IRQHandler)
+    EINT1Callback                            0x000017cd   Thumb Code     8  tictactoe_main.o(i.EINT1Callback)
+    EINT1_IRQHandler                         0x000017d9   Thumb Code    26  drvgpio.o(i.EINT1_IRQHandler)
+    GPAB_IRQHandler                          0x000017fd   Thumb Code    52  drvgpio.o(i.GPAB_IRQHandler)
+    GPCDE_IRQHandler                         0x00001839   Thumb Code    56  drvgpio.o(i.GPCDE_IRQHandler)
+    Initial_pannel                           0x0000192d   Thumb Code   526  lcd_driver.o(i.Initial_pannel)
+    PWRWU_IRQHandler                         0x00001c79   Thumb Code    32  drvsys.o(i.PWRWU_IRQHandler)
+    SPI0_IRQHandler                          0x00001ca1   Thumb Code    92  drvspi.o(i.SPI0_IRQHandler)
+    SPI1_IRQHandler                          0x00001d05   Thumb Code    92  drvspi.o(i.SPI1_IRQHandler)
+    SPI2_IRQHandler                          0x00001d69   Thumb Code    92  drvspi.o(i.SPI2_IRQHandler)
+    SPI3_IRQHandler                          0x00001dcd   Thumb Code    92  drvspi.o(i.SPI3_IRQHandler)
+    SetPACA                                  0x00001ead   Thumb Code   238  lcd_driver.o(i.SetPACA)
+    SystemCoreClockUpdate                    0x00001fa1   Thumb Code   130  system_nuc1xx.o(i.SystemCoreClockUpdate)
+    SystemInit                               0x00002041   Thumb Code     2  system_nuc1xx.o(i.SystemInit)
+    TMR0_IRQHandler                          0x00002045   Thumb Code   144  drvtimer.o(i.TMR0_IRQHandler)
+    TMR1_IRQHandler                          0x000020e1   Thumb Code   144  drvtimer.o(i.TMR1_IRQHandler)
+    TMR2_IRQHandler                          0x0000217d   Thumb Code   144  drvtimer.o(i.TMR2_IRQHandler)
+    TMR3_IRQHandler                          0x00002219   Thumb Code   144  drvtimer.o(i.TMR3_IRQHandler)
+    WDT_IRQHandler                           0x00002325   Thumb Code    42  drvtimer.o(i.WDT_IRQHandler)
+    WriteData                                0x00002359   Thumb Code    82  lcd_driver.o(i.WriteData)
+    __ARM_common_switch8                     0x000023b1   Thumb Code    28  drvgpio.o(i.__ARM_common_switch8)
+    close_seven_segment                      0x000023ff   Thumb Code    36  seven_segment.o(i.close_seven_segment)
+    main                                     0x00002ea9   Thumb Code   208  tictactoe_main.o(i.main)
+    show_seven_segment                       0x00003789   Thumb Code    60  seven_segment.o(i.show_seven_segment)
+    CH_OFFSET                                0x00003b6c   Data          16  drvtimer.o(.constdata)
+    Region$$Table$$Base                      0x00003b7c   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x00003b9c   Number         0  anon$$obj.o(Region$$Table)
+    SystemCoreClock                          0x20000000   Data           4  system_nuc1xx.o(.data)
+    CyclesPerUs                              0x20000004   Data           4  system_nuc1xx.o(.data)
+    gau32ClkSrcTbl                           0x20000008   Data          20  system_nuc1xx.o(.data)
+    SPI_PORT                                 0x20000038   Data          16  lcd_driver.o(.data)
+    SEG_BUF                                  0x20000048   Data          10  seven_segment.o(.data)
+    bIsTimer0Initial                         0x2000006c   Data           4  drvtimer.o(.data)
+    bIsTimer1Initial                         0x20000070   Data           4  drvtimer.o(.data)
+    bIsTimer2Initial                         0x20000074   Data           4  drvtimer.o(.data)
+    bIsTimer3Initial                         0x20000078   Data           4  drvtimer.o(.data)
+    bIsTimer0Used                            0x2000007c   Data           4  drvtimer.o(.data)
+    bIsTimer1Used                            0x20000080   Data           4  drvtimer.o(.data)
+    bIsTimer2Used                            0x20000084   Data           4  drvtimer.o(.data)
+    bIsTimer3Used                            0x20000088   Data           4  drvtimer.o(.data)
+    bIsSetTime0Event                         0x2000008c   Data           4  drvtimer.o(.data)
+    bIsSetTime1Event                         0x20000090   Data           4  drvtimer.o(.data)
+    bIsSetTime2Event                         0x20000094   Data           4  drvtimer.o(.data)
+    bIsSetTime3Event                         0x20000098   Data           4  drvtimer.o(.data)
+    u32EXTClockFreq                          0x200000bc   Data           4  drvtimer.o(.data)
+    _random_number_data                      0x20000580   Data         228  rand.o(.bss)
+    __libspace_start                         0x20000664   Data          96  libspace.o(.bss)
+    __temporary_stack_top$libspace           0x200006c4   Data           0  libspace.o(.bss)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x000001b5
+
+  Load Region LR_1 (Base: 0x00000000, Size: 0x00003c70, Max: 0xffffffff, ABSOLUTE)
+
+    Execution Region ER_RO (Base: 0x00000000, Size: 0x00003b9c, Max: 0xffffffff, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x00000000   0x000000c0   Data   RO           55    RESET               startup_nuc1xx.o
+    0x000000c0   0x00000008   Code   RO         1654  * !!!main             c_p.l(__main.o)
+    0x000000c8   0x0000003c   Code   RO         1827    !!!scatter          c_p.l(__scatter.o)
+    0x00000104   0x0000001a   Code   RO         1829    !!handler_copy      c_p.l(__scatter_copy.o)
+    0x0000011e   0x00000002   PAD
+    0x00000120   0x0000001c   Code   RO         1831    !!handler_zi        c_p.l(__scatter_zi.o)
+    0x0000013c   0x00000002   Code   RO         1640    .ARM.Collect$$_printf_percent$$00000000  c_p.l(_printf_percent.o)
+    0x0000013e   0x0000000a   Code   RO         1639    .ARM.Collect$$_printf_percent$$00000014  c_p.l(_printf_s.o)
+    0x00000148   0x00000004   Code   RO         1667    .ARM.Collect$$_printf_percent$$00000017  c_p.l(_printf_percent_end.o)
+    0x0000014c   0x00000006   Code   RO         1748    .ARM.Collect$$libinit$$00000000  c_p.l(libinit.o)
+    0x00000152   0x00000000   Code   RO         1670    .ARM.Collect$$libinit$$00000006  c_p.l(libinit2.o)
+    0x00000152   0x00000000   Code   RO         1672    .ARM.Collect$$libinit$$00000008  c_p.l(libinit2.o)
+    0x00000152   0x00000004   Code   RO         1673    .ARM.Collect$$libinit$$00000009  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1674    .ARM.Collect$$libinit$$0000000A  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1677    .ARM.Collect$$libinit$$0000000D  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1679    .ARM.Collect$$libinit$$0000000F  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1681    .ARM.Collect$$libinit$$00000011  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1683    .ARM.Collect$$libinit$$00000013  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1685    .ARM.Collect$$libinit$$00000015  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1687    .ARM.Collect$$libinit$$00000017  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1689    .ARM.Collect$$libinit$$00000019  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1691    .ARM.Collect$$libinit$$0000001B  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1693    .ARM.Collect$$libinit$$0000001D  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1695    .ARM.Collect$$libinit$$0000001F  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1697    .ARM.Collect$$libinit$$00000021  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1701    .ARM.Collect$$libinit$$00000028  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1703    .ARM.Collect$$libinit$$0000002A  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1705    .ARM.Collect$$libinit$$0000002C  c_p.l(libinit2.o)
+    0x00000156   0x00000000   Code   RO         1707    .ARM.Collect$$libinit$$0000002E  c_p.l(libinit2.o)
+    0x00000156   0x00000002   Code   RO         1708    .ARM.Collect$$libinit$$0000002F  c_p.l(libinit2.o)
+    0x00000158   0x00000002   Code   RO         1795    .ARM.Collect$$libshutdown$$00000000  c_p.l(libshutdown.o)
+    0x0000015a   0x00000000   Code   RO         1812    .ARM.Collect$$libshutdown$$00000003  c_p.l(libshutdown2.o)
+    0x0000015a   0x00000000   Code   RO         1815    .ARM.Collect$$libshutdown$$00000006  c_p.l(libshutdown2.o)
+    0x0000015a   0x00000000   Code   RO         1818    .ARM.Collect$$libshutdown$$00000009  c_p.l(libshutdown2.o)
+    0x0000015a   0x00000000   Code   RO         1820    .ARM.Collect$$libshutdown$$0000000B  c_p.l(libshutdown2.o)
+    0x0000015a   0x00000000   Code   RO         1823    .ARM.Collect$$libshutdown$$0000000E  c_p.l(libshutdown2.o)
+    0x0000015a   0x00000002   Code   RO         1824    .ARM.Collect$$libshutdown$$0000000F  c_p.l(libshutdown2.o)
+    0x0000015c   0x00000000   Code   RO         1656    .ARM.Collect$$rtentry$$00000000  c_p.l(rtentry.o)
+    0x0000015c   0x00000000   Code   RO         1710    .ARM.Collect$$rtentry$$00000002  c_p.l(rtentry2.o)
+    0x0000015c   0x00000006   Code   RO         1722    .ARM.Collect$$rtentry$$00000004  c_p.l(rtentry4.o)
+    0x00000162   0x00000000   Code   RO         1712    .ARM.Collect$$rtentry$$00000009  c_p.l(rtentry2.o)
+    0x00000162   0x00000004   Code   RO         1713    .ARM.Collect$$rtentry$$0000000A  c_p.l(rtentry2.o)
+    0x00000166   0x00000000   Code   RO         1715    .ARM.Collect$$rtentry$$0000000C  c_p.l(rtentry2.o)
+    0x00000166   0x00000008   Code   RO         1716    .ARM.Collect$$rtentry$$0000000D  c_p.l(rtentry2.o)
+    0x0000016e   0x00000002   Code   RO         1755    .ARM.Collect$$rtexit$$00000000  c_p.l(rtexit.o)
+    0x00000170   0x00000000   Code   RO         1777    .ARM.Collect$$rtexit$$00000002  c_p.l(rtexit2.o)
+    0x00000170   0x00000004   Code   RO         1778    .ARM.Collect$$rtexit$$00000003  c_p.l(rtexit2.o)
+    0x00000174   0x00000006   Code   RO         1779    .ARM.Collect$$rtexit$$00000004  c_p.l(rtexit2.o)
+    0x0000017a   0x00000002   PAD
+    0x0000017c   0x00000038   Code   RO         1641    .emb_text           c_p.l(rand.o)
+    0x000001b4   0x00000064   Code   RO           56  * .text               startup_nuc1xx.o
+    0x00000218   0x00000028   Code   RO         1613    .text               c_p.l(noretval__2sprintf.o)
+    0x00000240   0x0000006e   Code   RO         1615    .text               c_p.l(__printf.o)
+    0x000002ae   0x00000052   Code   RO         1617    .text               c_p.l(_printf_str.o)
+    0x00000300   0x00000040   Code   RO         1642    .text               c_p.l(rand.o)
+    0x00000340   0x00000040   Code   RO         1646    .text               c_p.l(rt_memclr.o)
+    0x00000380   0x0000015a   Code   RO         1648    .text               c_p.l(aeabi_sdiv.o)
+    0x000004da   0x00000006   Code   RO         1652    .text               c_p.l(heapauxi.o)
+    0x000004e0   0x00000030   Code   RO         1661    .text               c_p.l(_printf_char_common.o)
+    0x00000510   0x0000000a   Code   RO         1663    .text               c_p.l(_sputc.o)
+    0x0000051a   0x0000002e   Code   RO         1665    .text               c_p.l(_printf_char.o)
+    0x00000548   0x0000003e   Code   RO         1730    .text               c_p.l(sys_stackheap_outer.o)
+    0x00000586   0x0000000c   Code   RO         1733    .text               c_p.l(exit.o)
+    0x00000592   0x00000002   PAD
+    0x00000594   0x00000008   Code   RO         1751    .text               c_p.l(libspace.o)
+    0x0000059c   0x0000000c   Code   RO         1771    .text               c_p.l(sys_exit.o)
+    0x000005a8   0x00000002   Code   RO         1773    .text               c_p.l(use_no_semi.o)
+    0x000005aa   0x00000000   Code   RO         1775    .text               c_p.l(indicate_semi.o)
+    0x000005aa   0x00000002   PAD
+    0x000005ac   0x00000028   Code   RO          702    i.BOD_IRQHandler    drvsys.o
+    0x000005d4   0x00000046   Code   RO         1320    i.CalTimerInitValue  drvtimer.o
+    0x0000061a   0x00000002   PAD
+    0x0000061c   0x0000002c   Code   RO          462    i.DrvGPIO_ClrBit    drvgpio.o
+    0x00000648   0x00000080   Code   RO          473    i.DrvGPIO_EnableEINT1  drvgpio.o
+    0x000006c8   0x00000028   Code   RO          475    i.DrvGPIO_GetBit    drvgpio.o
+    0x000006f0   0x00000758   Code   RO          484    i.DrvGPIO_InitFunction  drvgpio.o
+    0x00000e48   0x00000078   Code   RO          485    i.DrvGPIO_Open      drvgpio.o
+    0x00000ec0   0x0000002c   Code   RO          486    i.DrvGPIO_SetBit    drvgpio.o
+    0x00000eec   0x0000002c   Code   RO          705    i.DrvSYS_Delay      drvsys.o
+    0x00000f18   0x00000008   Code   RO          720    i.DrvSYS_GetExtClockFreq  drvsys.o
+    0x00000f20   0x0000006c   Code   RO          721    i.DrvSYS_GetHCLKFreq  drvsys.o
+    0x00000f8c   0x00000078   Code   RO          722    i.DrvSYS_GetPLLClockFreq  drvsys.o
+    0x00001004   0x000000c0   Code   RO          723    i.DrvSYS_GetPLLContent  drvsys.o
+    0x000010c4   0x00000010   Code   RO          726    i.DrvSYS_IsProtectedRegLocked  drvsys.o
+    0x000010d4   0x000000ac   Code   RO          728    i.DrvSYS_Open       drvsys.o
+    0x00001180   0x00000038   Code   RO          734    i.DrvSYS_SelectHCLKSource  drvsys.o
+    0x000011b8   0x0000004c   Code   RO          743    i.DrvSYS_SetPLLContent  drvsys.o
+    0x00001204   0x0000005c   Code   RO         1336    i.DrvTIMER_EnableInt  drvtimer.o
+    0x00001260   0x00000024   Code   RO         1343    i.DrvTIMER_Init     drvtimer.o
+    0x00001284   0x000002ec   Code   RO         1344    i.DrvTIMER_Open     drvtimer.o
+    0x00001570   0x000001f4   Code   RO         1351    i.DrvTIMER_SetTimerEvent  drvtimer.o
+    0x00001764   0x00000044   Code   RO         1352    i.DrvTIMER_Start    drvtimer.o
+    0x000017a8   0x00000024   Code   RO          492    i.EINT0_IRQHandler  drvgpio.o
+    0x000017cc   0x0000000c   Code   RO           60    i.EINT1Callback     tictactoe_main.o
+    0x000017d8   0x00000024   Code   RO          493    i.EINT1_IRQHandler  drvgpio.o
+    0x000017fc   0x0000003c   Code   RO          494    i.GPAB_IRQHandler   drvgpio.o
+    0x00001838   0x00000040   Code   RO          495    i.GPCDE_IRQHandler  drvgpio.o
+    0x00001878   0x00000068   Code   RO         1358    i.GetTimerClock     drvtimer.o
+    0x000018e0   0x0000001c   Code   RO           61    i.Init_MenuButton   tictactoe_main.o
+    0x000018fc   0x00000030   Code   RO           62    i.Init_Timer0       tictactoe_main.o
+    0x0000192c   0x00000218   Code   RO          373    i.Initial_pannel    lcd_driver.o
+    0x00001b44   0x00000014   Code   RO          497    i.NVIC_EnableIRQ    drvgpio.o
+    0x00001b58   0x00000014   Code   RO         1360    i.NVIC_EnableIRQ    drvtimer.o
+    0x00001b6c   0x00000078   Code   RO          498    i.NVIC_SetPriority  drvgpio.o
+    0x00001be4   0x00000078   Code   RO         1361    i.NVIC_SetPriority  drvtimer.o
+    0x00001c5c   0x0000001a   Code   RO           63    i.OpenKeyPad        tictactoe_main.o
+    0x00001c76   0x00000002   PAD
+    0x00001c78   0x00000028   Code   RO          750    i.PWRWU_IRQHandler  drvsys.o
+    0x00001ca0   0x00000064   Code   RO         1051    i.SPI0_IRQHandler   drvspi.o
+    0x00001d04   0x00000064   Code   RO         1052    i.SPI1_IRQHandler   drvspi.o
+    0x00001d68   0x00000064   Code   RO         1053    i.SPI2_IRQHandler   drvspi.o
+    0x00001dcc   0x00000064   Code   RO         1054    i.SPI3_IRQHandler   drvspi.o
+    0x00001e30   0x0000007c   Code   RO           64    i.ScanKey           tictactoe_main.o
+    0x00001eac   0x000000f4   Code   RO          374    i.SetPACA           lcd_driver.o
+    0x00001fa0   0x000000a0   Code   RO           17    i.SystemCoreClockUpdate  system_nuc1xx.o
+    0x00002040   0x00000002   Code   RO           18    i.SystemInit        system_nuc1xx.o
+    0x00002042   0x00000002   PAD
+    0x00002044   0x0000009c   Code   RO         1362    i.TMR0_IRQHandler   drvtimer.o
+    0x000020e0   0x0000009c   Code   RO         1363    i.TMR1_IRQHandler   drvtimer.o
+    0x0000217c   0x0000009c   Code   RO         1364    i.TMR2_IRQHandler   drvtimer.o
+    0x00002218   0x0000009c   Code   RO         1365    i.TMR3_IRQHandler   drvtimer.o
+    0x000022b4   0x00000070   Code   RO           65    i.Timer0_Tick       tictactoe_main.o
+    0x00002324   0x00000034   Code   RO         1366    i.WDT_IRQHandler    drvtimer.o
+    0x00002358   0x00000058   Code   RO          377    i.WriteData         lcd_driver.o
+    0x000023b0   0x0000001c   Code   RO          691    i.__ARM_common_switch8  drvgpio.o
+    0x000023cc   0x0000001c   Code   RO           66    i.board_full        tictactoe_main.o
+    0x000023e8   0x00000016   Code   RO           67    i.buzzer_init       tictactoe_main.o
+    0x000023fe   0x00000024   Code   RO          440    i.close_seven_segment  seven_segment.o
+    0x00002422   0x00000002   PAD
+    0x00002424   0x00000028   Code   RO           68    i.delay_us          tictactoe_main.o
+    0x0000244c   0x0000008a   Code   RO           69    i.draw_big_o        tictactoe_main.o
+    0x000024d6   0x00000040   Code   RO           70    i.draw_big_x        tictactoe_main.o
+    0x00002516   0x00000002   PAD
+    0x00002518   0x00000180   Code   RO           71    i.draw_board_gui    tictactoe_main.o
+    0x00002698   0x000000c4   Code   RO           72    i.draw_main_menu    tictactoe_main.o
+    0x0000275c   0x00000054   Code   RO           73    i.draw_timer_text   tictactoe_main.o
+    0x000027b0   0x00000092   Code   RO           74    i.draw_win_line     tictactoe_main.o
+    0x00002842   0x00000002   PAD
+    0x00002844   0x000000c4   Code   RO           75    i.enter_cheat_input_mode  tictactoe_main.o
+    0x00002908   0x00000098   Code   RO           76    i.execute_cheat_win  tictactoe_main.o
+    0x000029a0   0x00000014   Code   RO           77    i.fb_clear          tictactoe_main.o
+    0x000029b4   0x00000032   Code   RO           78    i.fb_clear_rect     tictactoe_main.o
+    0x000029e6   0x00000002   PAD
+    0x000029e8   0x00000060   Code   RO           79    i.fb_draw_char      tictactoe_main.o
+    0x00002a48   0x00000096   Code   RO           80    i.fb_draw_line      tictactoe_main.o
+    0x00002ade   0x00000020   Code   RO           81    i.fb_draw_string    tictactoe_main.o
+    0x00002afe   0x00000078   Code   RO           82    i.fb_draw_thick_line  tictactoe_main.o
+    0x00002b76   0x00000002   PAD
+    0x00002b78   0x00000060   Code   RO           83    i.fb_set_pixel      tictactoe_main.o
+    0x00002bd8   0x00000030   Code   RO           84    i.fb_update         tictactoe_main.o
+    0x00002c08   0x00000040   Code   RO           85    i.find_winning_move  tictactoe_main.o
+    0x00002c48   0x0000002e   Code   RO           86    i.get_cell_center   tictactoe_main.o
+    0x00002c76   0x00000002   PAD
+    0x00002c78   0x0000003c   Code   RO           87    i.get_key           tictactoe_main.o
+    0x00002cb4   0x00000070   Code   RO           88    i.get_key_timed     tictactoe_main.o
+    0x00002d24   0x00000054   Code   RO           89    i.get_winning_line  tictactoe_main.o
+    0x00002d78   0x000000ec   Code   RO           90    i.human_turn        tictactoe_main.o
+    0x00002e64   0x00000044   Code   RO           91    i.level_label       tictactoe_main.o
+    0x00002ea8   0x000000e0   Code   RO           92    i.main              tictactoe_main.o
+    0x00002f88   0x000000cc   Code   RO           93    i.minimax           tictactoe_main.o
+    0x00003054   0x0000028c   Code   RO           94    i.play_round        tictactoe_main.o
+    0x000032e0   0x0000007c   Code   RO           95    i.play_tone         tictactoe_main.o
+    0x0000335c   0x0000004c   Code   RO           96    i.random_empty      tictactoe_main.o
+    0x000033a8   0x00000040   Code   RO           97    i.read_key_once     tictactoe_main.o
+    0x000033e8   0x00000094   Code   RO           98    i.read_key_with_longpress_5  tictactoe_main.o
+    0x0000347c   0x00000028   Code   RO           99    i.reset_scores      tictactoe_main.o
+    0x000034a4   0x00000046   Code   RO          100    i.rgb_set           tictactoe_main.o
+    0x000034ea   0x00000002   PAD
+    0x000034ec   0x00000028   Code   RO          101    i.robot_move        tictactoe_main.o
+    0x00003514   0x00000020   Code   RO          102    i.robot_move_easy   tictactoe_main.o
+    0x00003534   0x00000078   Code   RO          103    i.robot_move_hard   tictactoe_main.o
+    0x000035ac   0x00000064   Code   RO          104    i.robot_move_normal  tictactoe_main.o
+    0x00003610   0x000000a4   Code   RO          105    i.show_level_menu   tictactoe_main.o
+    0x000036b4   0x000000d4   Code   RO          106    i.show_menu         tictactoe_main.o
+    0x00003788   0x00000040   Code   RO          441    i.show_seven_segment  seven_segment.o
+    0x000037c8   0x00000020   Code   RO          107    i.show_status       tictactoe_main.o
+    0x000037e8   0x00000024   Code   RO          108    i.start_turn_timer  tictactoe_main.o
+    0x0000380c   0x0000000c   Code   RO          109    i.stop_turn_timer   tictactoe_main.o
+    0x00003818   0x0000004c   Code   RO          110    i.update_score      tictactoe_main.o
+    0x00003864   0x00000034   Code   RO          111    i.update_streak_leds  tictactoe_main.o
+    0x00003898   0x00000048   Code   RO          112    i.win_celebration   tictactoe_main.o
+    0x000038e0   0x0000027c   Data   RO          114    .constdata          tictactoe_main.o
+    0x00003b5c   0x00000010   Data   RO          751    .constdata          drvsys.o
+    0x00003b6c   0x00000010   Data   RO         1368    .constdata          drvtimer.o
+    0x00003b7c   0x00000020   Data   RO         1825    Region$$Table       anon$$obj.o
+
+
+    Execution Region ER_RW (Base: 0x20000000, Size: 0x000000d4, Max: 0xffffffff, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   0x0000001c   Data   RW           19    .data               system_nuc1xx.o
+    0x2000001c   0x00000019   Data   RW          115    .data               tictactoe_main.o
+    0x20000035   0x00000003   PAD
+    0x20000038   0x00000010   Data   RW          380    .data               lcd_driver.o
+    0x20000048   0x0000000a   Data   RW          442    .data               seven_segment.o
+    0x20000052   0x00000002   PAD
+    0x20000054   0x00000010   Data   RW          499    .data               drvgpio.o
+    0x20000064   0x00000008   Data   RW          752    .data               drvsys.o
+    0x2000006c   0x00000068   Data   RW         1369    .data               drvtimer.o
+
+
+    Execution Region ER_ZI (Base: 0x200000d4, Size: 0x000009f4, Max: 0xffffffff, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x200000d4   0x00000409   Zero   RW          113    .bss                tictactoe_main.o
+    0x200004dd   0x00000003   PAD
+    0x200004e0   0x00000050   Zero   RW         1055    .bss                drvspi.o
+    0x20000530   0x00000050   Zero   RW         1367    .bss                drvtimer.o
+    0x20000580   0x000000e4   Zero   RW         1643    .bss                c_p.l(rand.o)
+    0x20000664   0x00000060   Zero   RW         1752    .bss                c_p.l(libspace.o)
+    0x200006c4   0x00000004   PAD
+    0x200006c8   0x00000000   Zero   RW           54    HEAP                startup_nuc1xx.o
+    0x200006c8   0x00000400   Zero   RW           53    STACK               startup_nuc1xx.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+         0          0          0          0          0       4188   core_cm0.o
+      2620        184          0         16          0      21602   drvgpio.o
+       400         32          0          0         80      12492   drvspi.o
+       872        122         16          8          0      10102   drvsys.o
+      2434        280         16        104         80      13228   drvtimer.o
+       868         22          0         16          0       2630   lcd_driver.o
+       100          4          0         10          0       2161   seven_segment.o
+       100         46        192          0       1024        744   startup_nuc1xx.o
+       162         30          0         28          0     119286   system_nuc1xx.o
+      5632        758        636         25       1033     149751   tictactoe_main.o
+
+    ----------------------------------------------------------------------
+     13208       1478        892        212       2220     336184   Object Totals
+         0          0         32          0          0          0   (incl. Generated)
+        20          0          0          5          3          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+         8          0          0          0          0         68   __main.o
+       110          0          0          0          0         76   __printf.o
+        60          8          0          0          0          0   __scatter.o
+        26          0          0          0          0          0   __scatter_copy.o
+        28          0          0          0          0          0   __scatter_zi.o
+        46          0          0          0          0        100   _printf_char.o
+        48          6          0          0          0         88   _printf_char_common.o
+         2          0          0          0          0          0   _printf_percent.o
+         4          0          0          0          0          0   _printf_percent_end.o
+        10          0          0          0          0          0   _printf_s.o
+        82          0          0          0          0         72   _printf_str.o
+        10          0          0          0          0         60   _sputc.o
+       346          0          0          0          0         92   aeabi_sdiv.o
+        12          0          0          0          0         64   exit.o
+         6          0          0          0          0        136   heapauxi.o
+         0          0          0          0          0          0   indicate_semi.o
+         6          0          0          0          0          0   libinit.o
+         6          0          0          0          0          0   libinit2.o
+         2          0          0          0          0          0   libshutdown.o
+         2          0          0          0          0          0   libshutdown2.o
+         8          4          0          0         96         68   libspace.o
+        40          4          0          0          0         84   noretval__2sprintf.o
+       120         18          0          0        228        156   rand.o
+        64          0          0          0          0        108   rt_memclr.o
+         0          0          0          0          0          0   rtentry.o
+        12          0          0          0          0          0   rtentry2.o
+         6          0          0          0          0          0   rtentry4.o
+         2          0          0          0          0          0   rtexit.o
+        10          0          0          0          0          0   rtexit2.o
+        12          4          0          0          0         60   sys_exit.o
+        62          0          0          0          0         80   sys_stackheap_outer.o
+         2          0          0          0          0         68   use_no_semi.o
+
+    ----------------------------------------------------------------------
+      1160         44          0          0        328       1380   Library Totals
+         8          0          0          0          4          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+      1152         44          0          0        324       1380   c_p.l
+
+    ----------------------------------------------------------------------
+      1160         44          0          0        328       1380   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+     14368       1522        892        212       2548     332500   Grand Totals
+     14368       1522        892        212       2548     332500   ELF Image Totals
+     14368       1522        892        212          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                15260 (  14.90kB)
+    Total RW  Size (RW Data + ZI Data)              2760 (   2.70kB)
+    Total ROM Size (Code + RO Data + RW Data)      15472 (  15.11kB)
+
+==============================================================================
+
